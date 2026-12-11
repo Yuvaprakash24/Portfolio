@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yuva Prakash Sai Gunupuru, AI Engineer</title>
+<meta name="description" content="AI Engineer who ships production LLM agents for clients, from code auto-remediation and RAG to voice and sales automation, with evaluation, guardrails and tracing built in.">
+<meta name="author" content="Yuva Prakash Sai Gunupuru">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://yuvaprakashsai-portfolio.web.app/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Yuva Prakash Sai Gunupuru">
+<meta property="og:title" content="Yuva Prakash Sai Gunupuru, AI Engineer">
+<meta property="og:description" content="I ship production LLM agents: code auto-remediation, RAG, voice and sales automation, with evaluation, guardrails and tracing built in.">
+<meta property="og:url" content="https://yuvaprakashsai-portfolio.web.app/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Yuva Prakash Sai Gunupuru, AI Engineer">
+<meta name="twitter:description" content="I ship production LLM agents: code auto-remediation, RAG, voice and sales automation, with evaluation, guardrails and tracing built in.">
+<meta name="theme-color" content="#121110">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+  (function () {
+    var d = document.documentElement, t;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    d.setAttribute('data-theme', t);
+    d.classList.add('js');
+    setTimeout(function () { if (!window.__app) d.classList.remove('js'); }, 3000);
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;800&family=Geist+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Yuva Prakash Sai Gunupuru","jobTitle":"AI Engineer","url":"https://yuvaprakashsai-portfolio.web.app/","email":"mailto:yuvaprakashsaigunupuru@gmail.com","worksFor":{"@type":"Organization","name":"Cerebrone.ai"},"alumniOf":{"@type":"CollegeOrUniversity","name":"ACE Engineering College"},"address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressCountry":"IN"},"sameAs":["https://github.com/Yuvaprakash24","https://www.linkedin.com/in/yuvaprakashsai-gunupuru"]}
+</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="Back to top"><span class="tilde">~/</span>yuva<span class="logo-caret" aria-hidden="true"></span></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="kbtn" type="button" data-palette-open aria-label="Open the command menu"><span class="kbd-hint">Ctrl K</span><span class="kbd-menu">Menu</span></button>
+    <button class="icon-btn theme-btn" type="button" id="themeBtn" aria-label="Switch theme">
+      <svg class="i-moon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.6 9.8A5.6 5.6 0 0 1 6.2 2.4a5.6 5.6 0 1 0 7.4 7.4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+    <a class="btn solid sm" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </div>
+  <div class="progress" aria-hidden="true"><span></span></div>
+</header>
+
+<main id="main">
+  <!-- Hero: a live agent graph behind an agent run that introduces me -->
+  <section class="hero" id="top">
+    <canvas id="graph" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="whoami mono"><span class="user">yuva@hyderabad</span><span class="path">~</span><span class="dollar">$</span><span class="typed">whoami</span></p>
+        <h1 class="name" id="name">Yuva Prakash Sai Gunupuru</h1>
+        <p class="role"><b>AI Engineer</b> in Hyderabad, India. I build LLM agents that run in production, and the guardrails and tracing that keep them honest.</p>
+        <div class="ctas">
+          <a class="btn solid" href="resume.pdf" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0L4.6 6.6M8 10l3.4-3.4M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Resume
+          </a>
+          <a class="btn" href="mailto:yuvaprakashsaigunupuru@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/Yuvaprakash24" target="_blank" rel="noopener">GitHub <span class="ext" aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://www.linkedin.com/in/yuvaprakashsai-gunupuru" target="_blank" rel="noopener">LinkedIn <span class="ext" aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hint mono">Press <kbd class="kbd-hint">Ctrl K</kbd> to jump anywhere</p>
+      </div>
+
+      <div class="term run-card">
+        <div class="term-bar">
+          <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="term-title">agent.run()</span>
+          <span class="state" id="runState" data-state="done">done</span>
+          <button class="icon-btn small" type="button" id="replay" aria-label="Replay the introduction" title="Replay">
+            <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v2.8h-2.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="term-body">
+          <p class="prompt mono"><span class="muted">›</span> introduce yourself</p>
+          <p class="resp"><span class="ghost" aria-hidden="true">I ship production LLM agents for clients, from code auto-remediation and RAG to voice and sales automation, with evaluation, guardrails and tracing built in.</span><span class="live" id="stream">I ship production LLM agents for clients, from code auto-remediation and RAG to voice and sales automation, with evaluation, guardrails and tracing built in.</span></p>
+          <div class="calls">
+            <p class="calls-lbl mono">tool calls</p>
+            <ul>
+              <li><a class="tool" href="#experience"><span class="fn">get_experience</span>()<span class="st">200</span></a></li>
+              <li><a class="tool" href="#projects"><span class="fn">list_projects</span>()<span class="st">200</span></a></li>
+              <li><a class="tool" href="resume.pdf" target="_blank" rel="noopener"><span class="fn">fetch</span>("resume.pdf")<span class="st">200</span></a></li>
+              <li><a class="tool" href="#contact"><span class="fn">contact</span>()<span class="st">200</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience: the career as a trace waterfall -->
+  <section class="sec" id="experience">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <h2>Experience</h2>
+        <p class="sec-sub">My career, drawn as a trace. Open any span to read it.</p>
+      </header>
+
+      <div class="trace reveal" id="trace">
+        <div class="trace-top">
+          <p class="trace-id mono"><span class="muted">trace</span> career <span class="live-pill"><i></i>live</span></p>
+          <p class="legend mono"><span class="lg ai">AI engineering</span><span class="lg web">Web development</span></p>
+          <button class="btn sm" id="expandAll" type="button">Expand all</button>
+        </div>
+        <div class="axis" aria-hidden="true"><span></span><span></span><span></span><div class="scale"></div></div>
+        <ol class="spans">
+          <li class="span ai live open" id="exp-cerebrone" data-from="2025-07" data-path="experience/cerebrone.ai" data-tags="codex-sdk langgraph serpapi openrouter hugging-face agents-sdk azure-ai-search rag langfuse grafana">
+            <button class="span-row" type="button" aria-expanded="true" aria-controls="exp-cerebrone-body">
+              <span class="chev" aria-hidden="true"></span>
+              <span class="span-name"><b>Cerebrone.ai</b><span>AI Engineer, full-time</span></span>
+              <span class="span-when mono">Jul 2025 → now</span>
+              <span class="track" aria-hidden="true"><span class="bar"></span></span>
+            </button>
+            <div class="span-wrap" id="exp-cerebrone-body"><div class="span-inner">
+              <p class="span-meta mono">Remote · Jul 2025 – Present</p>
+              <ul class="events">
+                <li><span class="tag">agent</span><span>Built a production agent for a client that finds root causes in logs and auto-fixes code or data, using Codex SDK.</span></li>
+                <li><span class="tag">agent</span><span>Deployed an AI marketing agent that improved engagement by <strong>15%</strong>, using LangGraph, SerpAPI and OpenRouter.</span></li>
+                <li><span class="tag">multimodal</span><span>Automated disclaimers on a client’s daily video ads by classifying them with Qwen3-Omni (chosen over Gemma 4).</span></li>
+                <li><span class="tag">rag</span><span>Developed a RAG chatbot for a client using OpenAI Agents SDK and Azure AI Search, with batch testing.</span></li>
+                <li><span class="tag">tracing</span><span>Set up live tracing for production AI agents to catch and debug failures fast, using Langfuse and Grafana.</span></li>
+              </ul>
+            </div></div>
+          </li>
+
+          <li class="span ai live open" id="exp-worksmith" data-from="2026-09" data-path="experience/worksmith-tech" data-tags="twilio gemini mcp voice-agents">
+            <button class="span-row" type="button" aria-expanded="true" aria-controls="exp-worksmith-body">
+              <span class="chev" aria-hidden="true"></span>
+              <span class="span-name"><b>Worksmith Tech</b><span>AI Engineer, freelance</span></span>
+              <span class="span-when mono">Sep 2026 → now</span>
+              <span class="track" aria-hidden="true"><span class="bar"></span></span>
+            </button>
+            <div class="span-wrap" id="exp-worksmith-body"><div class="span-inner">
+              <p class="span-meta mono">Hyderabad, hybrid · Sep 2026 – Present</p>
+              <ul class="events">
+                <li><span class="tag">voice</span><span>Built a real-time phone voice agent on Twilio and Gemini Live that handles interruptions and replies with low latency.</span></li>
+                <li><span class="tag">mcp</span><span>Created an AI sales agent that finds and scores leads (<strong>95%</strong> with verified emails) via a custom Apollo MCP connector.</span></li>
+                <li><span class="tag">agent</span><span>Shipped a LinkedIn content agent that learns the company’s voice from its website and drafts posts with hashtags.</span></li>
+                <li><span class="tag">tools</span><span>Delivered a Government e-Marketplace (GeM) bid assistant and a leave tracker, and redesigned the company website.</span></li>
+              </ul>
+            </div></div>
+          </li>
+
+          <li class="span web" id="exp-reacredence" data-from="2025-02" data-to="2025-06" data-path="experience/reacredence" data-tags="drf django nextjs">
+            <button class="span-row" type="button" aria-expanded="false" aria-controls="exp-reacredence-body">
+              <span class="chev" aria-hidden="true"></span>
+              <span class="span-name"><b>Reacredence IT Solutions</b><span>Full Stack Python Developer Intern</span></span>
+              <span class="span-when mono">Feb → Jun 2025</span>
+              <span class="track" aria-hidden="true"><span class="bar"></span></span>
+            </button>
+            <div class="span-wrap" id="exp-reacredence-body"><div class="span-inner">
+              <p class="span-meta mono">Remote · Feb 2025 – Jun 2025</p>
+              <ul class="events">
+                <li><span class="tag">chatbot</span><span>Created a WhatsApp chatbot that handles bookings and status checks for <strong>500+ users</strong>.</span></li>
+                <li><span class="tag">web</span><span>Built a university client’s accessible e-commerce site for blind users, using Django REST and Next.js.</span></li>
+              </ul>
+            </div></div>
+          </li>
+
+          <li class="span web" id="exp-lbyh" data-from="2024-01" data-to="2024-04" data-path="experience/learning-beyond-your-horizon">
+            <button class="span-row" type="button" aria-expanded="false" aria-controls="exp-lbyh-body">
+              <span class="chev" aria-hidden="true"></span>
+              <span class="span-name"><b>Learning Beyond Your Horizon CBSE</b><span>Web Developer Intern, front-end lead</span></span>
+              <span class="span-when mono">Jan → Apr 2024</span>
+              <span class="track" aria-hidden="true"><span class="bar"></span></span>
+            </button>
+            <div class="span-wrap" id="exp-lbyh-body"><div class="span-inner">
+              <p class="span-meta mono">Remote · Jan 2024 – Apr 2024</p>
+              <ul class="events">
+                <li><span class="tag">lead</span><span>Led an 8-member frontend team that delivered the platform’s UI/UX <strong>2 weeks ahead of schedule</strong>.</span></li>
+                <li><span class="tag">frontend</span><span>Built 10+ components, improving platform load performance by <strong>25%</strong>.</span></li>
+              </ul>
+            </div></div>
+          </li>
+
+          <li class="span web" id="exp-ey" data-from="2023-12" data-to="2024-01" data-path="experience/ey" data-tags="django">
+            <button class="span-row" type="button" aria-expanded="false" aria-controls="exp-ey-body">
+              <span class="chev" aria-hidden="true"></span>
+              <span class="span-name"><b>EY (Ernst &amp; Young)</b><span>Full Stack Web Developer Intern</span></span>
+              <span class="span-when mono">Dec 2023 → Jan 2024</span>
+              <span class="track" aria-hidden="true"><span class="bar"></span></span>
+            </button>
+            <div class="span-wrap" id="exp-ey-body"><div class="span-inner">
+              <p class="span-meta mono">Remote · Dec 2023 – Jan 2024</p>
+              <ul class="events">
+                <li><span class="tag">web</span><span>Customized the Django Admin to manage user data, permissions and workflows, improving admin efficiency by <strong>35%</strong>.</span></li>
+              </ul>
+            </div></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects: each diagram is the project's real pipeline, animated -->
+  <section class="sec" id="projects">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <h2>Projects</h2>
+        <p class="sec-sub">Each diagram is that project’s real pipeline, running.</p>
+      </header>
+
+      <div class="proj-grid">
+        <article class="proj wide reveal" id="proj-support" data-path="projects/support-concierge" data-tags="langgraph openrouter python sqlite multi-agent">
+          <figure class="viz">
+            <svg class="vz" viewBox="0 0 340 190" data-still="2.4" role="img" aria-label="Animated pipeline: tickets pass a classifier and an extractor to a router written in code, which sends them to auto-resolve, human review or escalate. A security ticket is forced to escalate by a hard rule.">
+              <path class="ed" d="M64 27H84M176 27H196"/>
+              <path class="ed" d="M242 42C242 62 170 56 170 76"/>
+              <path class="ed" d="M170 106C170 128 54 124 54 148"/>
+              <path class="ed" d="M170 106V148"/>
+              <path class="ed" d="M170 106C170 128 286 124 286 148"/>
+              <rect class="nd" x="4" y="12" width="60" height="30" rx="7"/><text x="34" y="31" text-anchor="middle">ticket</text>
+              <rect class="nd" x="84" y="12" width="92" height="30" rx="7"/><text x="130" y="31" text-anchor="middle">classifier</text>
+              <rect class="nd" x="196" y="12" width="92" height="30" rx="7"/><text x="242" y="31" text-anchor="middle">extractor</text>
+              <rect class="nd hi" x="110" y="76" width="120" height="30" rx="7"/><text x="170" y="95" text-anchor="middle">router (code)</text>
+              <rect class="flash" x="110" y="76" width="120" height="30" rx="7" opacity="0"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.78;0.8;0.9;0.93;1"/></rect>
+              <text class="t-bad" x="238" y="95" opacity="0">hard rule<animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.78;0.8;0.9;0.93;1"/></text>
+              <rect class="nd" x="4" y="148" width="100" height="30" rx="7"/><text x="54" y="167" text-anchor="middle">auto-resolve</text>
+              <rect class="nd" x="120" y="148" width="100" height="30" rx="7"/><text x="170" y="167" text-anchor="middle">review</text>
+              <rect class="nd" x="236" y="148" width="100" height="30" rx="7"/><text x="286" y="167" text-anchor="middle">escalate</text>
+              <rect class="glow ok" x="4" y="148" width="100" height="30" rx="7" opacity="0"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.37;0.39;0.52;1"/></rect>
+              <rect class="glow warn" x="120" y="148" width="100" height="30" rx="7" opacity="0"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.65;0.67;0.8;1"/></rect>
+              <rect class="glow bad" x="236" y="148" width="100" height="30" rx="7" opacity="0"><animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.92;0.94;0.99;1"/></rect>
+              <path id="sc-a" d="M64 27H242V42C242 62 170 56 170 76V106C170 128 54 124 54 148" fill="none"/>
+              <path id="sc-b" d="M64 27H242V42C242 62 170 56 170 76V148" fill="none"/>
+              <path id="sc-c" d="M64 27H242V42C242 62 170 56 170 76V106C170 128 286 124 286 148" fill="none"/>
+              <circle class="pk ok" r="5">
+                <animateMotion dur="9s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.38;1"><mpath href="#sc-a"/></animateMotion>
+                <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.38;0.4;1"/>
+              </circle>
+              <circle class="pk warn" r="5" opacity="0">
+                <animateMotion dur="9s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.28;0.66;1"><mpath href="#sc-b"/></animateMotion>
+                <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.27;0.28;0.66;0.68;1"/>
+              </circle>
+              <circle class="pk bad" r="5" opacity="0">
+                <animateMotion dur="9s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.55;0.93;1"><mpath href="#sc-c"/></animateMotion>
+                <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.54;0.55;0.93;0.95;1"/>
+              </circle>
+            </svg>
+            <figcaption class="viz-key mono"><span class="k ok">spam or thanks → auto-resolve</span><span class="k warn">refund → human review</span><span class="k bad">security → escalate</span></figcaption>
+          </figure>
+          <div class="proj-body">
+            <h3>Support Concierge</h3>
+            <p class="kind mono">Multi-agent ticket triage</p>
+            <p>A ticket passes a classifier and an extractor. Then a router written in plain code decides: auto-resolve, draft a reply for human review, or escalate.</p>
+            <ul>
+              <li>Money, account deletion, legal and security tickets can never be auto-resolved. That rule lives in code, not in a prompt.</li>
+              <li>Ticket text is wrapped as untrusted input, and jailbreak phrases force an escalation.</li>
+              <li>Every agent step is saved to SQLite as an audit trail, with a command-line review queue for humans.</li>
+            </ul>
+            <p class="stack"><span>LangGraph</span><span>OpenRouter</span><span>Python</span><span>SQLite</span><span>pytest</span></p>
+            <p class="links"><a href="https://github.com/Yuvaprakash24/support-concierge" target="_blank" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="proj reveal" id="proj-social" data-path="projects/ai-social-media-agent" data-tags="langgraph drf django nextjs supabase openrouter serpapi gemini python">
+          <figure class="viz">
+            <svg class="vz" viewBox="0 0 340 192" data-still="3.2" role="img" aria-label="Animated pipeline: the site and documents shape a brand voice, an optional research step runs, a post with an image is written, and it fans out as drafts to X, Facebook, Instagram and LinkedIn.">
+              <path class="ed" d="M96 27H124M216 27H244"/>
+              <path class="ed" d="M290 42C290 62 170 56 170 76"/>
+              <path class="ed" d="M170 106C170 128 41 124 41 148"/>
+              <path class="ed" d="M170 106C170 126 127 128 127 148"/>
+              <path class="ed" d="M170 106C170 126 213 128 213 148"/>
+              <path class="ed" d="M170 106C170 128 299 124 299 148"/>
+              <rect class="nd" x="4" y="12" width="92" height="30" rx="7"/><text x="50" y="31" text-anchor="middle">site + docs</text>
+              <rect class="nd" x="124" y="12" width="92" height="30" rx="7"/><text x="170" y="31" text-anchor="middle">brand voice</text>
+              <rect class="nd dash" x="244" y="12" width="92" height="30" rx="7"/><text x="290" y="31" text-anchor="middle">research</text>
+              <text class="t-m" x="336" y="58" text-anchor="end">optional</text>
+              <rect class="nd hi" x="116" y="76" width="108" height="30" rx="7"/><text x="170" y="95" text-anchor="middle">post + image</text>
+              <rect class="glow ai" x="116" y="76" width="108" height="30" rx="7" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.43;0.46;0.6;1"/></rect>
+              <rect class="nd" x="4" y="148" width="74" height="36" rx="7"/><text x="41" y="163" text-anchor="middle">X</text>
+              <rect class="nd" x="90" y="148" width="74" height="36" rx="7"/><text x="127" y="163" text-anchor="middle">Facebook</text>
+              <rect class="nd" x="176" y="148" width="74" height="36" rx="7"/><text x="213" y="163" text-anchor="middle">Instagram</text>
+              <rect class="nd" x="262" y="148" width="74" height="36" rx="7"/><text x="299" y="163" text-anchor="middle">LinkedIn</text>
+              <g opacity="0">
+                <text class="t-ok small" x="41" y="178" text-anchor="middle">draft ✓</text>
+                <text class="t-ok small" x="127" y="178" text-anchor="middle">draft ✓</text>
+                <text class="t-ok small" x="213" y="178" text-anchor="middle">draft ✓</text>
+                <text class="t-ok small" x="299" y="178" text-anchor="middle">draft ✓</text>
+                <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.72;0.75;0.95;0.98;1"/>
+              </g>
+              <path id="sm-main" d="M96 27H290V42C290 62 170 56 170 76V106" fill="none"/>
+              <path id="sm-1" d="M170 106C170 128 41 124 41 148" fill="none"/>
+              <path id="sm-2" d="M170 106C170 126 127 128 127 148" fill="none"/>
+              <path id="sm-3" d="M170 106C170 126 213 128 213 148" fill="none"/>
+              <path id="sm-4" d="M170 106C170 128 299 124 299 148" fill="none"/>
+              <circle class="pk" r="5">
+                <animateMotion dur="6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.45;1"><mpath href="#sm-main"/></animateMotion>
+                <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.45;0.47;1"/>
+              </circle>
+              <circle class="pk" r="4" opacity="0"><animateMotion dur="6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.47;0.72;1"><mpath href="#sm-1"/></animateMotion><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.46;0.47;0.72;0.74;1"/></circle>
+              <circle class="pk" r="4" opacity="0"><animateMotion dur="6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.47;0.72;1"><mpath href="#sm-2"/></animateMotion><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.46;0.47;0.72;0.74;1"/></circle>
+              <circle class="pk" r="4" opacity="0"><animateMotion dur="6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.47;0.72;1"><mpath href="#sm-3"/></animateMotion><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.46;0.47;0.72;0.74;1"/></circle>
+              <circle class="pk" r="4" opacity="0"><animateMotion dur="6s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.47;0.72;1"><mpath href="#sm-4"/></animateMotion><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.46;0.47;0.72;0.74;1"/></circle>
+            </svg>
+          </figure>
+          <div class="proj-body">
+            <h3>AI Social Media Agent</h3>
+            <p class="kind mono">Brand-voice posts, researched and published</p>
+            <p>Learns a brand’s voice from its website and documents, researches a topic, plans post angles, and writes posts for each platform with matching AI-generated images.</p>
+            <ul>
+              <li>Publishes to X, Facebook, Instagram and LinkedIn over OAuth, saving every post as an editable draft first.</li>
+              <li>Research can be switched off to save API calls.</li>
+            </ul>
+            <p class="stack"><span>LangGraph</span><span>Django REST Framework</span><span>Next.js</span><span>Supabase</span><span>OpenRouter</span><span>SerpAPI</span><span>Gemini</span></p>
+            <p class="links"><a href="https://github.com/Yuvaprakash24/marketing_agent" target="_blank" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="proj reveal" id="proj-voice" data-path="projects/ai-voice-agent" data-tags="nextjs fastapi socketio gemini voice-agents python vercel">
+          <figure class="viz">
+            <svg class="vz" viewBox="0 0 340 184" data-still="0.7" role="img" aria-label="Animated pipeline: microphone audio streams from the browser through a FastAPI and Socket.IO server to Gemini Live, and Gemini's spoken reply streams back.">
+              <text class="t-ai" x="170" y="16" text-anchor="middle">mic_audio · 16 kHz →</text>
+              <path class="ed" d="M96 84H124M216 84H244"/>
+              <path class="ed" d="M96 112H124M216 112H244"/>
+              <rect class="nd" x="4" y="28" width="92" height="120" rx="9"/><text x="50" y="50" text-anchor="middle">browser</text>
+              <rect class="nd" x="124" y="28" width="92" height="120" rx="9"/><text x="170" y="50" text-anchor="middle">FastAPI</text><text class="t-m" x="170" y="66" text-anchor="middle">Socket.IO</text>
+              <text class="t-m relay" x="170" y="120" text-anchor="middle">⇄</text>
+              <rect class="nd hi" x="244" y="28" width="92" height="120" rx="9"/><text x="290" y="50" text-anchor="middle">Gemini</text><text class="t-m" x="290" y="66" text-anchor="middle">Live API</text>
+              <g>
+                <rect class="wv u" x="27" y="98" width="6" height="32" rx="3" style="--d:0s"/>
+                <rect class="wv u" x="37" y="98" width="6" height="32" rx="3" style="--d:-.15s"/>
+                <rect class="wv u" x="47" y="98" width="6" height="32" rx="3" style="--d:-.3s"/>
+                <rect class="wv u" x="57" y="98" width="6" height="32" rx="3" style="--d:-.1s"/>
+                <rect class="wv u" x="67" y="98" width="6" height="32" rx="3" style="--d:-.25s"/>
+                <rect class="wv b" x="267" y="98" width="6" height="32" rx="3" style="--d:0s"/>
+                <rect class="wv b" x="277" y="98" width="6" height="32" rx="3" style="--d:-.15s"/>
+                <rect class="wv b" x="287" y="98" width="6" height="32" rx="3" style="--d:-.3s"/>
+                <rect class="wv b" x="297" y="98" width="6" height="32" rx="3" style="--d:-.1s"/>
+                <rect class="wv b" x="307" y="98" width="6" height="32" rx="3" style="--d:-.25s"/>
+              </g>
+              <text class="t-web" x="170" y="174" text-anchor="middle">← bot_audio · 24 kHz</text>
+              <path id="va-up" d="M96 84H244" fill="none"/>
+              <path id="va-down" d="M244 112H96" fill="none"/>
+              <circle class="pk" r="4"><animateMotion dur="4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.3;1"><mpath href="#va-up"/></animateMotion><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.3;0.31;1"/></circle>
+              <circle class="pk" r="4" opacity="0"><animateMotion dur="4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.08;0.38;1"><mpath href="#va-up"/></animateMotion><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.07;0.08;0.38;0.39;1"/></circle>
+              <circle class="pk" r="4" opacity="0"><animateMotion dur="4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.16;0.46;1"><mpath href="#va-up"/></animateMotion><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.15;0.16;0.46;0.47;1"/></circle>
+              <circle class="pk web" r="4" opacity="0"><animateMotion dur="4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5;0.8;1"><mpath href="#va-down"/></animateMotion><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.49;0.5;0.8;0.81;1"/></circle>
+              <circle class="pk web" r="4" opacity="0"><animateMotion dur="4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.58;0.88;1"><mpath href="#va-down"/></animateMotion><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.57;0.58;0.88;0.89;1"/></circle>
+              <circle class="pk web" r="4" opacity="0"><animateMotion dur="4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.66;0.96;1"><mpath href="#va-down"/></animateMotion><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.65;0.66;0.96;0.97;1"/></circle>
+            </svg>
+          </figure>
+          <div class="proj-body">
+            <h3>AI Voice Agent</h3>
+            <p class="kind mono">Real-time voice assistant</p>
+            <p>Streams your microphone audio to a FastAPI and Socket.IO server, which relays it to Gemini’s native-audio model and streams the spoken reply straight back.</p>
+            <ul>
+              <li>Built the real-time audio pipeline: 16 kHz audio in, 24 kHz audio out, with live listening and speaking states.</li>
+            </ul>
+            <p class="stack"><span>Next.js</span><span>FastAPI</span><span>Socket.IO</span><span>Gemini Live API</span></p>
+            <p class="links"><a href="https://github.com/Yuvaprakash24/ai-voice-agent-frontend" target="_blank" rel="noopener">Frontend code <span aria-hidden="true">↗</span></a><a href="https://github.com/Yuvaprakash24/ai-voice-agent-backend" target="_blank" rel="noopener">Backend code <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+
+        <article class="proj reveal" id="proj-ultron" data-path="projects/ultron" data-tags="python mcp javascript voice-agents">
+          <figure class="viz">
+            <svg class="vz" viewBox="0 0 340 190" data-still="1.1" role="img" aria-label="Animated pipeline: voice commands reach a custom MCP server and an allowlist gate. Requests for Chrome and Zoom pass, a system-key request is blocked, and each action is written to an audit log.">
+              <path class="ed" d="M84 63H104M196 63H209"/>
+              <path class="ed" d="M235 63C246 63 246 24 256 24"/>
+              <path class="ed" d="M235 63H256"/>
+              <path class="ed bad dash" d="M235 63C246 63 246 102 256 102"/>
+              <path class="ed dash" d="M222 76V118"/>
+              <rect class="nd" x="4" y="48" width="80" height="30" rx="7"/><text x="44" y="67" text-anchor="middle">voice</text>
+              <rect class="nd" x="104" y="48" width="92" height="30" rx="7"/><text x="150" y="67" text-anchor="middle">MCP server</text>
+              <text class="t-m" x="222" y="38" text-anchor="middle">allowlist</text>
+              <rect class="nd hi" x="211" y="52" width="22" height="22" rx="5" transform="rotate(45 222 63)"/>
+              <rect class="flash" x="211" y="52" width="22" height="22" rx="5" transform="rotate(45 222 63)" opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.61;0.63;0.72;0.75;1"/></rect>
+              <rect class="nd" x="256" y="10" width="80" height="28" rx="7"/><text x="296" y="28" text-anchor="middle">Chrome</text>
+              <rect class="nd" x="256" y="49" width="80" height="28" rx="7"/><text x="296" y="67" text-anchor="middle">Zoom</text>
+              <rect class="nd bad" x="256" y="88" width="80" height="28" rx="7"/><text class="t-bad" x="296" y="106" text-anchor="middle">sys keys</text>
+              <rect class="glow ok" x="256" y="10" width="80" height="28" rx="7" opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.14;0.16;0.3;1"/></rect>
+              <rect class="glow ok" x="256" y="49" width="80" height="28" rx="7" opacity="0"><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.39;0.41;0.55;1"/></rect>
+              <rect class="nd" x="4" y="118" width="332" height="66" rx="8"/>
+              <text class="t-m" x="326" y="138" text-anchor="end">audit.log</text>
+              <text class="t-ok small" x="14" y="138" opacity="0">✓ chrome   focus<animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.15;0.17;0.92;0.95;1"/></text>
+              <text class="t-ok small" x="14" y="156" opacity="0">✓ zoom     open<animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.4;0.42;0.92;0.95;1"/></text>
+              <text class="t-bad small" x="14" y="174" opacity="0">✕ blocked  system key<animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.63;0.65;0.92;0.95;1"/></text>
+              <path id="ul-c" d="M84 63H235C246 63 246 24 256 24" fill="none"/>
+              <path id="ul-z" d="M84 63H256" fill="none"/>
+              <path id="ul-w" d="M84 63H209" fill="none"/>
+              <circle class="pk ok" r="5"><animateMotion dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.15;1"><mpath href="#ul-c"/></animateMotion><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.15;0.17;1"/></circle>
+              <circle class="pk ok" r="5" opacity="0"><animateMotion dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.25;0.4;1"><mpath href="#ul-z"/></animateMotion><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.24;0.25;0.4;0.42;1"/></circle>
+              <circle class="pk bad" r="5" opacity="0"><animateMotion dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5;0.62;1"><mpath href="#ul-w"/></animateMotion><animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.49;0.5;0.68;0.71;1"/></circle>
+            </svg>
+          </figure>
+          <div class="proj-body">
+            <h3>Ultron</h3>
+            <p class="kind mono">Desktop voice assistant</p>
+            <p>Controls Windows apps by voice through a custom MCP server built on Python and the Win32 API.</p>
+            <ul>
+              <li>Safety is enforced in code: allowlisted apps only, screenshots of the active window only, blocked system shortcuts, a corner failsafe and an audit log of every action.</li>
+              <li>Wake word, spoken progress, a live work view, Hindi and Telugu speech, and an animated 3D avatar.</li>
+            </ul>
+            <p class="stack"><span>Python</span><span>MCP</span><span>Win32 API</span><span>JavaScript</span></p>
+            <p class="links"><span class="private mono">private repository</span></p>
+          </div>
+        </article>
+
+        <article class="proj reveal" id="proj-job" data-path="projects/job-research-ai-agent" data-tags="langgraph langchain serpapi fastapi nextjs tailwind openrouter python vercel">
+          <figure class="viz">
+            <svg class="vz" viewBox="0 0 340 186" data-still="4.4" role="img" aria-label="Animated pipeline: a search for a role and location goes to SerpAPI, a LangGraph flow and DeepSeek, and job listings come back with insights and tips.">
+              <clipPath id="jr-clip"><rect x="34" y="12" width="0" height="24"><animate attributeName="width" dur="7s" repeatCount="indefinite" values="0;0;166;166;0" keyTimes="0;0.04;0.22;0.95;1"/></rect></clipPath>
+              <rect class="nd" x="4" y="8" width="332" height="32" rx="8"/>
+              <circle class="ic" cx="19" cy="23" r="5"/><path class="ic" d="M23 27L27 31"/>
+              <text x="34" y="29" clip-path="url(#jr-clip)">AI Engineer · Hyderabad</text>
+              <rect class="caret-r" x="34" y="15" width="2" height="17"><animate attributeName="x" dur="7s" repeatCount="indefinite" values="34;34;201;201;34" keyTimes="0;0.04;0.22;0.95;1"/></rect>
+              <path class="ed" d="M52 40V56M100 70H122M218 70H240"/>
+              <rect class="nd" x="4" y="56" width="96" height="28" rx="7"/><text x="52" y="74" text-anchor="middle">SerpAPI</text>
+              <rect class="nd" x="122" y="56" width="96" height="28" rx="7"/><text x="170" y="74" text-anchor="middle">LangGraph</text>
+              <rect class="nd hi" x="240" y="56" width="96" height="28" rx="7"/><text x="288" y="74" text-anchor="middle">DeepSeek</text>
+              <path id="jr-p" d="M52 40V70H288" fill="none"/>
+              <circle class="pk" r="5" opacity="0"><animateMotion dur="7s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.23;0.42;1"><mpath href="#jr-p"/></animateMotion><animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.22;0.23;0.42;0.44;1"/></circle>
+              <g opacity="0">
+                <rect class="nd" x="4" y="98" width="332" height="24" rx="6"/><rect class="sk" x="12" y="104" width="12" height="12" rx="3"/><rect class="sk" x="32" y="104" width="118" height="5" rx="2.5"/><rect class="sk" x="32" y="112" width="70" height="4" rx="2"/><text class="t-ok small" x="326" y="114" text-anchor="end">insight ✓</text>
+                <animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.44;0.5;0.92;0.96;1"/>
+                <animateTransform attributeName="transform" type="translate" dur="7s" repeatCount="indefinite" values="18 0;18 0;0 0;0 0" keyTimes="0;0.44;0.5;1"/>
+              </g>
+              <g opacity="0">
+                <rect class="nd" x="4" y="126" width="332" height="24" rx="6"/><rect class="sk" x="12" y="132" width="12" height="12" rx="3"/><rect class="sk" x="32" y="132" width="96" height="5" rx="2.5"/><rect class="sk" x="32" y="140" width="84" height="4" rx="2"/><text class="t-ok small" x="326" y="142" text-anchor="end">tips ✓</text>
+                <animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.52;0.58;0.92;0.96;1"/>
+                <animateTransform attributeName="transform" type="translate" dur="7s" repeatCount="indefinite" values="18 0;18 0;0 0;0 0" keyTimes="0;0.52;0.58;1"/>
+              </g>
+              <g opacity="0">
+                <rect class="nd" x="4" y="154" width="332" height="24" rx="6"/><rect class="sk" x="12" y="160" width="12" height="12" rx="3"/><rect class="sk" x="32" y="160" width="132" height="5" rx="2.5"/><rect class="sk" x="32" y="168" width="58" height="4" rx="2"/><text class="t-ok small" x="326" y="170" text-anchor="end">insight ✓</text>
+                <animate attributeName="opacity" dur="7s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6;0.66;0.92;0.96;1"/>
+                <animateTransform attributeName="transform" type="translate" dur="7s" repeatCount="indefinite" values="18 0;18 0;0 0;0 0" keyTimes="0;0.6;0.66;1"/>
+              </g>
+            </svg>
+          </figure>
+          <div class="proj-body">
+            <h3>Job Research AI Agent</h3>
+            <p class="kind mono">Open-source job research agent</p>
+            <p>Searches live job listings by role and location through SerpAPI, then a LangGraph flow uses DeepSeek to add insights and tips for your target role.</p>
+            <p class="stack"><span>LangGraph</span><span>LangChain</span><span>DeepSeek</span><span>SerpAPI</span><span>FastAPI</span><span>Next.js</span><span>Tailwind CSS</span></p>
+            <p class="links"><a href="https://job-researcher.vercel.app" target="_blank" rel="noopener">Live app <span aria-hidden="true">↗</span></a><a href="https://github.com/Yuvaprakash24/JobResearcher-AI_Agent" target="_blank" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills: pick one and grep my work for it -->
+  <section class="sec" id="skills">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <h2>Skills</h2>
+        <p class="sec-sub">Pick a highlighted skill to see where I’ve used it.</p>
+      </header>
+      <div class="skills-wrap">
+        <div class="skill-groups reveal">
+          <div class="sg"><h3>AI and LLMs</h3><p class="chips">
+            <span class="chip" data-skill="langchain">LangChain</span><span class="chip" data-skill="langgraph">LangGraph</span><span class="chip" data-skill="openai-api">OpenAI API</span><span class="chip" data-skill="agents-sdk">OpenAI Agents SDK</span><span class="chip" data-skill="codex-sdk">Codex SDK</span><span class="chip" data-skill="claude-api">Claude API</span><span class="chip" data-skill="gemini">Google Gemini API</span><span class="chip" data-skill="hugging-face">Hugging Face (Qwen3-Omni)</span><span class="chip" data-skill="openrouter">OpenRouter</span><span class="chip" data-skill="serpapi">SerpAPI</span><span class="chip" data-skill="mcp">Model Context Protocol (MCP)</span><span class="chip" data-skill="rag">RAG</span><span class="chip" data-skill="multi-agent">Multi-agent systems</span><span class="chip" data-skill="voice-agents">Voice agents</span>
+          </p></div>
+          <div class="sg"><h3>Languages</h3><p class="chips">
+            <span class="chip" data-skill="python">Python</span><span class="chip" data-skill="java">Java</span><span class="chip" data-skill="javascript">JavaScript</span><span class="chip" data-skill="c">C</span><span class="chip" data-skill="html">HTML</span><span class="chip" data-skill="css">CSS</span>
+          </p></div>
+          <div class="sg"><h3>Frameworks and frontend</h3><p class="chips">
+            <span class="chip" data-skill="django">Django</span><span class="chip" data-skill="drf">Django REST Framework</span><span class="chip" data-skill="fastapi">FastAPI</span><span class="chip" data-skill="socketio">Socket.IO</span><span class="chip" data-skill="react">React.js</span><span class="chip" data-skill="nextjs">Next.js</span><span class="chip" data-skill="tailwind">Tailwind CSS</span><span class="chip" data-skill="mui">Material UI</span><span class="chip" data-skill="bootstrap">Bootstrap</span>
+          </p></div>
+          <div class="sg"><h3>Databases</h3><p class="chips">
+            <span class="chip" data-skill="postgresql">PostgreSQL</span><span class="chip" data-skill="mysql">MySQL</span><span class="chip" data-skill="sqlite">SQLite</span><span class="chip" data-skill="mongodb">MongoDB</span><span class="chip" data-skill="firebase">Firebase</span><span class="chip" data-skill="supabase">Supabase</span><span class="chip" data-skill="azure-ai-search">Azure AI Search</span>
+          </p></div>
+          <div class="sg"><h3>Cloud and DevOps</h3><p class="chips">
+            <span class="chip" data-skill="docker">Docker</span><span class="chip" data-skill="github-actions">GitHub Actions</span><span class="chip" data-skill="aws-ec2">AWS EC2</span><span class="chip" data-skill="digitalocean">DigitalOcean</span><span class="chip" data-skill="render">Render</span><span class="chip" data-skill="vercel">Vercel</span><span class="chip" data-skill="netlify">Netlify</span><span class="chip" data-skill="cloudinary">Cloudinary</span>
+          </p></div>
+          <div class="sg"><h3>Observability</h3><p class="chips">
+            <span class="chip" data-skill="langfuse">Langfuse</span><span class="chip" data-skill="grafana">Grafana</span>
+          </p></div>
+          <div class="sg"><h3>Developer tools</h3><p class="chips">
+            <span class="chip" data-skill="git">Git</span><span class="chip" data-skill="github">GitHub</span><span class="chip" data-skill="vscode">VS Code</span><span class="chip" data-skill="cursor">Cursor</span><span class="chip" data-skill="postman">Postman</span>
+          </p></div>
+        </div>
+
+        <aside class="grep term reveal" aria-live="polite">
+          <div class="term-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="term-title">~/work</span></div>
+          <div class="grep-body mono">
+            <p class="grep-cmd"><span class="dollar">$</span> <span id="grepCmd">grep -rl "LangGraph" ~/work</span></p>
+            <ul class="grep-out" id="grepOut"></ul>
+            <p class="grep-count" id="grepCount"></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section class="sec" id="achievements">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <h2>Achievements</h2>
+        <p class="sec-sub">Competitive programming, certifications and education.</p>
+      </header>
+
+      <div class="stats">
+        <div class="stat rank reveal">
+          <p class="num"><span data-count="16" data-from="26309">16</span><span class="of">/ 26,309</span></p>
+          <p class="lbl">My global rank in CodeChef Starters 158</p>
+          <div class="rank-bar" aria-hidden="true"><i class="marker"></i></div>
+          <p class="rank-scale mono" aria-hidden="true"><span>#1</span><span>#26,309</span></p>
+        </div>
+        <div class="stat reveal">
+          <p class="num"><span data-count="950">950</span><span class="plus">+</span></p>
+          <p class="lbl">Data structures and algorithms problems solved on LeetCode, CodeChef and Codeforces</p>
+        </div>
+        <div class="stat reveal">
+          <p class="num"><span data-count="5">5</span><span class="plus">×</span></p>
+          <p class="lbl">Top 100 finishes in CodeChef contests</p>
+        </div>
+      </div>
+
+      <div class="ach-two">
+        <div class="certs reveal">
+          <h3>Certifications</h3>
+          <ul>
+            <li id="cert-claude" data-path="certifications/building-with-the-claude-api" data-tags="claude-api"><span>Building with the Claude API</span><span class="mono muted">Anthropic Academy</span></li>
+            <li id="cert-mcp" data-path="certifications/introduction-to-mcp" data-tags="mcp"><span>Introduction to Model Context Protocol</span><span class="mono muted">Anthropic Academy</span></li>
+            <li id="cert-nptel" data-path="certifications/joy-of-computing-python" data-tags="python"><span>The Joy of Computing Using Python, Elite + Silver</span><span class="mono muted">IIT Madras (NPTEL)</span></li>
+            <li><span>Career Essentials in Cybersecurity</span><span class="mono muted">Microsoft and LinkedIn</span></li>
+          </ul>
+        </div>
+        <div class="edu reveal">
+          <h3>Education</h3>
+          <div class="edu-card">
+            <p class="mono muted">2021 – 2025</p>
+            <p class="edu-school">ACE Engineering College, JNTU Hyderabad</p>
+            <p>B.Tech in Information Technology (CSIT)</p>
+            <p class="mono">CGPA 8 / 10</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="sec contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <h2>Let’s build something that ships.</h2>
+        <p class="lead">Email is the quickest way to reach me. I’m also on LinkedIn and GitHub.</p>
+        <div class="ctas">
+          <a class="btn solid" href="mailto:yuvaprakashsaigunupuru@gmail.com">Email me</a>
+          <button class="btn" type="button" data-copy-email>Copy email address</button>
+        </div>
+      </div>
+      <div class="term reveal">
+        <div class="term-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="term-title">~/contact</span></div>
+        <dl class="kv mono">
+          <div><dt>email</dt><dd><a href="mailto:yuvaprakashsaigunupuru@gmail.com">yuvaprakashsaigunupuru@gmail.com</a></dd></div>
+          <div><dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/yuvaprakashsai-gunupuru" target="_blank" rel="noopener">in/yuvaprakashsai-gunupuru</a></dd></div>
+          <div><dt>github</dt><dd><a href="https://github.com/Yuvaprakash24" target="_blank" rel="noopener">github.com/Yuvaprakash24</a></dd></div>
+          <div><dt>resume</dt><dd><a href="resume.pdf" target="_blank" rel="noopener">resume.pdf</a></dd></div>
+          <div><dt>based in</dt><dd>Hyderabad, India</dd></div>
+        </dl>
+        <p class="kv-prompt mono"><span class="dollar">$</span> <span class="caret" aria-hidden="true"></span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>© 2026 Yuva Prakash Sai Gunupuru</p>
+    <p class="mono muted">Hand-built with HTML, CSS and JavaScript. Press <kbd class="kbd-hint">Ctrl K</kbd> to jump anywhere.</p>
+  </div>
+</footer>
+
+<dialog class="palette" id="palette" aria-label="Command menu">
+  <div class="pal-in">
+    <div class="pal-head"><span class="mono pal-sign" aria-hidden="true">›</span><input class="pal-input" id="palInput" type="text" placeholder="Type a command…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palList" aria-label="Search commands"></div>
+    <ul class="pal-list" id="palList" role="listbox" aria-label="Commands"></ul>
+    <p class="pal-foot mono"><span>↑ ↓ to move</span><span>Enter to run</span><span>Esc to close</span></p>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
