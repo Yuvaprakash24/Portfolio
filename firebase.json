@@ -1,13 +1,24 @@
 {
-  "hosting": {
-    "public": "public",
-    "ignore": ["firebase.json", "**/.*"],
-    "cleanUrls": true,
-    "headers": [
-      {
-        "source": "**/*.@(css|js|svg)",
-        "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }]
-      }
-    ]
-  }
+  "hosting": [
+    {
+      "target": "main",
+      "public": "public",
+      "ignore": ["firebase.json", "**/.*"],
+      "cleanUrls": true,
+      "headers": [
+        {
+          "source": "**/*.@(css|js|svg)",
+          "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }]
+        }
+      ]
+    },
+    {
+      "target": "legacy",
+      "public": "public",
+      "ignore": ["firebase.json", "**/.*"],
+      "redirects": [
+        { "regex": "^/(.*)$", "destination": "https://yuvaprakashsai.web.app/:1", "type": 301 }
+      ]
+    }
+  ]
 }

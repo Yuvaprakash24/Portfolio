@@ -1,5 +1,13 @@
 {
   "projects": {
     "default": "yuvaprakashsai-portfolio"
+  },
+  "targets": {
+    "yuvaprakashsai-portfolio": {
+      "hosting": {
+        "main": ["yuvaprakashsai"],
+        "legacy": ["yuvaprakashsai-portfolio"]
+      }
+    }
   }
 }
