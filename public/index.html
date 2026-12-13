@@ -326,9 +326,9 @@
           </div>
         </article>
 
-        <article class="proj reveal" id="proj-voice" data-path="projects/ai-voice-agent" data-tags="nextjs fastapi socketio gemini voice-agents python vercel">
+        <article class="proj reveal" id="proj-voice" data-path="projects/ai-portfolio-voice-agent" data-tags="nextjs fastapi socketio gemini voice-agents python vercel">
           <figure class="viz">
-            <svg class="vz" viewBox="0 0 340 184" data-still="0.7" role="img" aria-label="Animated pipeline: microphone audio streams from the browser through a FastAPI and Socket.IO server to Gemini Live, and Gemini's spoken reply streams back.">
+            <svg class="vz" viewBox="0 0 340 200" data-still="0.7" role="img" aria-label="Animated pipeline: microphone audio streams from the browser through a FastAPI and Socket.IO server to Gemini Live, which answers from a structured profile of my work given to it at the start of the session, and its spoken reply streams back.">
               <text class="t-ai" x="170" y="16" text-anchor="middle">mic_audio · 16 kHz →</text>
               <path class="ed" d="M96 84H124M216 84H244"/>
               <path class="ed" d="M96 112H124M216 112H244"/>
@@ -336,6 +336,8 @@
               <rect class="nd" x="124" y="28" width="92" height="120" rx="9"/><text x="170" y="50" text-anchor="middle">FastAPI</text><text class="t-m" x="170" y="66" text-anchor="middle">Socket.IO</text>
               <text class="t-m relay" x="170" y="120" text-anchor="middle">⇄</text>
               <rect class="nd hi" x="244" y="28" width="92" height="120" rx="9"/><text x="290" y="50" text-anchor="middle">Gemini</text><text class="t-m" x="290" y="66" text-anchor="middle">Live API</text>
+              <path class="ed dash" d="M290 148V168" style="stroke:var(--ai);stroke-opacity:.7"/>
+              <rect class="nd hi dash" x="244" y="168" width="92" height="28" rx="7"/><text class="small" x="290" y="186" text-anchor="middle">profile.json</text>
               <g>
                 <rect class="wv u" x="27" y="98" width="6" height="32" rx="3" style="--d:0s"/>
                 <rect class="wv u" x="37" y="98" width="6" height="32" rx="3" style="--d:-.15s"/>
@@ -360,11 +362,12 @@
             </svg>
           </figure>
           <div class="proj-body">
-            <h3>AI Voice Agent</h3>
-            <p class="kind mono">Real-time voice assistant</p>
-            <p>Streams your microphone audio to a FastAPI and Socket.IO server, which relays it to Gemini’s native-audio model and streams the spoken reply straight back.</p>
+            <h3>AI Portfolio Voice Agent</h3>
+            <p class="kind mono">Talk to my portfolio</p>
+            <p>Ask about my work out loud and it answers as me. Your mic audio streams through a FastAPI and Socket.IO server to Gemini Live, which replies in speech from a structured profile of my work.</p>
             <ul>
-              <li>Built the real-time audio pipeline: 16 kHz audio in, 24 kHz audio out, with live listening and speaking states.</li>
+              <li>Answers recruiters’ questions about my work, grounded on a structured profile given to the model at the start of each session.</li>
+              <li>Streams 16 kHz mic audio in and 24 kHz replies out live over Socket.IO, with polite fallbacks for questions it can’t answer.</li>
             </ul>
             <p class="stack"><span>Next.js</span><span>FastAPI</span><span>Socket.IO</span><span>Gemini Live API</span></p>
             <p class="links"><a href="https://github.com/Yuvaprakash24/ai-voice-agent-frontend" target="_blank" rel="noopener">Frontend code <span aria-hidden="true">↗</span></a><a href="https://github.com/Yuvaprakash24/ai-voice-agent-backend" target="_blank" rel="noopener">Backend code <span aria-hidden="true">↗</span></a></p>
