@@ -1,0 +1,130 @@
+{
+  "name": "Yuva Prakash Sai Gunupuru",
+  "title": "AI Engineer",
+  "location": "Hyderabad, India",
+  "summary": "AI Engineer who ships production LLM agents for clients, from code auto-remediation and RAG to voice and sales automation, with evaluation, guardrails and tracing built in.",
+  "contact": {
+    "email": "yuvaprakashsaigunupuru@gmail.com",
+    "linkedin": "linkedin.com/in/yuvaprakashsai-gunupuru",
+    "github": "github.com/Yuvaprakash24",
+    "portfolio": "yuvaprakashsai.web.app",
+    "resume": "the Resume button on this portfolio"
+  },
+  "experience": [
+    {
+      "company": "Cerebrone.ai",
+      "role": "AI Engineer (Full-Time)",
+      "dates": "Jul 2025 – Present",
+      "location": "Remote",
+      "highlights": [
+        "Built a production agent for a client that finds root causes in logs and auto-fixes code or data, using the Codex SDK. It turns the fixes engineers used to make by hand into agent skills, and checks each fix in a sandbox before it ships.",
+        "Deployed an AI marketing agent that improved engagement by 15%, using LangGraph, SerpAPI and OpenRouter.",
+        "Automated disclaimers on a client's daily video ads by classifying each ad with Qwen3-Omni, which was chosen over Gemma 4 after comparing their results.",
+        "Developed a RAG chatbot for a client using the OpenAI Agents SDK and Azure AI Search, with batch testing to check answer quality.",
+        "Set up live tracing for production AI agents to catch and debug failures fast, using Langfuse and Grafana."
+      ]
+    },
+    {
+      "company": "Worksmith Tech",
+      "role": "AI Engineer (Freelance)",
+      "dates": "Sep 2026 – Present",
+      "location": "Hyderabad, hybrid",
+      "highlights": [
+        "Built a real-time phone voice agent on Twilio and Gemini Live that handles interruptions and replies with low latency.",
+        "Created an AI sales agent that finds and scores leads, with 95% of leads having verified emails, through a custom Apollo MCP connector.",
+        "Shipped a LinkedIn content agent that learns the company's voice from its website and drafts posts with hashtags for the team to review.",
+        "Delivered a Government e-Marketplace (GeM) bid assistant and a leave tracker, and redesigned the company website."
+      ]
+    },
+    {
+      "company": "Reacredence IT Solutions",
+      "role": "Full Stack Python Developer Intern",
+      "dates": "Feb 2025 – Jun 2025",
+      "location": "Remote",
+      "highlights": [
+        "Created a WhatsApp chatbot that handles bookings and status checks for 500+ users.",
+        "Built a university client's accessible e-commerce site for blind users, using Django REST Framework and Next.js."
+      ]
+    },
+    {
+      "company": "Learning Beyond Your Horizon (CBSE)",
+      "role": "Web Developer Intern (Front End Lead)",
+      "dates": "Jan 2024 – Apr 2024",
+      "location": "Remote",
+      "highlights": [
+        "Led an 8-member frontend team that delivered the platform's UI and UX 2 weeks ahead of schedule.",
+        "Built 10+ components, improving platform load performance by 25%."
+      ]
+    },
+    {
+      "company": "EY (Ernst & Young)",
+      "role": "Full Stack Web Developer Intern",
+      "dates": "Dec 2023 – Jan 2024",
+      "location": "Remote",
+      "highlights": [
+        "Customized the Django Admin to manage user data, permissions and workflows, improving admin efficiency by 35%."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Support Concierge",
+      "what": "Multi-agent support ticket triage.",
+      "details": "A ticket passes a classifier and an extractor, then a router written in plain code decides to auto-resolve it, draft a reply for human review, or escalate. Refund, account deletion, legal and security tickets can never be auto-resolved; that rule lives in code, not in a prompt. Ticket text is treated as untrusted input, prompt-injection phrases force an escalation, and every agent step is saved to SQLite as an audit trail with a command-line review queue.",
+      "stack": ["LangGraph", "OpenRouter", "Python", "SQLite", "pytest"],
+      "link": "github.com/Yuvaprakash24/support-concierge"
+    },
+    {
+      "name": "AI Social Media Agent",
+      "what": "Brand-voice social posts, researched and published.",
+      "details": "Learns a brand's voice from its website and documents, researches a topic, plans post angles, and writes posts for each platform with matching AI-generated images. Publishes to X, Facebook, Instagram and LinkedIn over OAuth, saving every post as an editable draft first. Research can be switched off to save API calls.",
+      "stack": ["LangGraph", "Django REST Framework", "Next.js", "Supabase", "OpenRouter", "SerpAPI", "Gemini"],
+      "link": "github.com/Yuvaprakash24/marketing_agent"
+    },
+    {
+      "name": "AI Portfolio Voice Agent",
+      "what": "This voice agent: talk to my portfolio.",
+      "details": "Visitors ask about my work out loud and it answers as me. Their mic audio streams at 16 kHz through a FastAPI and Socket.IO server to the Gemini Live API, which replies in 24 kHz speech, grounded on a structured profile of my work that is given to the model at the start of each session. It streams replies as they are generated, stops talking when interrupted, shows live captions, and falls back politely on questions it can't answer.",
+      "stack": ["FastAPI", "Socket.IO", "Gemini Live API", "JavaScript", "Web Audio"],
+      "link": "github.com/Yuvaprakash24/Portfolio"
+    },
+    {
+      "name": "Ultron",
+      "what": "Desktop AI voice assistant for Windows.",
+      "details": "Controls Windows apps by voice through a custom MCP server built on Python and the Win32 API. Safety is enforced in code: allowlisted apps only, screenshots of the active window only, blocked system shortcuts, a corner failsafe and an audit log of every action. It has a wake word, spoken progress, a live work view, Hindi and Telugu speech, and an animated 3D avatar.",
+      "stack": ["Python", "MCP", "Win32 API", "JavaScript"],
+      "link": "private repository"
+    },
+    {
+      "name": "Job Research AI Agent",
+      "what": "Open-source job research agent.",
+      "details": "Searches live job listings by role and location through SerpAPI, then a LangGraph flow uses DeepSeek to add company insights and tips for the target role.",
+      "stack": ["LangGraph", "LangChain", "DeepSeek", "SerpAPI", "FastAPI", "Next.js", "Tailwind CSS"],
+      "link": "a live app and code on GitHub, linked from the portfolio"
+    }
+  ],
+  "skills": {
+    "AI and LLM development": ["LangChain", "LangGraph", "OpenAI API", "OpenAI Agents SDK", "Codex SDK", "Claude API", "Google Gemini API", "Hugging Face (Qwen3-Omni)", "OpenRouter", "SerpAPI", "Model Context Protocol (MCP)", "RAG", "Multi-agent systems", "Voice agents"],
+    "Programming languages": ["Python", "Java", "JavaScript", "C", "HTML", "CSS"],
+    "Frameworks and frontend": ["Django", "Django REST Framework", "FastAPI", "Socket.IO", "React.js", "Next.js", "Tailwind CSS", "Material UI", "Bootstrap"],
+    "Databases and backend": ["PostgreSQL", "MySQL", "SQLite", "MongoDB", "Firebase", "Supabase", "Azure AI Search"],
+    "Cloud, DevOps and CI/CD": ["Docker", "GitHub Actions", "AWS EC2", "DigitalOcean", "Render", "Vercel", "Netlify", "Cloudinary"],
+    "Observability": ["Langfuse", "Grafana"],
+    "Developer tools": ["Git", "GitHub", "VS Code", "Cursor", "Postman"]
+  },
+  "achievements": [
+    "Rank 16 out of 26,309 in CodeChef Starters 158, and a top-100 finish five times.",
+    "Solved 950+ data structures and algorithms problems across LeetCode, CodeChef and Codeforces."
+  ],
+  "certifications": [
+    "Building with the Claude API, from Anthropic Academy.",
+    "Introduction to Model Context Protocol (MCP), from Anthropic Academy.",
+    "Elite + Silver certification in The Joy of Computing Using Python, from IIT Madras (NPTEL).",
+    "Career Essentials in Cybersecurity, from Microsoft and LinkedIn."
+  ],
+  "education": [
+    {"school": "ACE Engineering College, JNTU Hyderabad", "degree": "B.Tech in Information Technology (CSIT)", "years": "2021 – 2025", "score": "8/10 CGPA"},
+    {"school": "Sri Chaitanya Junior College", "degree": "Intermediate, MPC", "years": "2019 – 2021", "score": "8.8/10 CGPA"},
+    {"school": "Sri Chaitanya E-Techno School", "degree": "Secondary School Education", "years": "2019", "score": "10/10 CGPA"}
+  ]
+}

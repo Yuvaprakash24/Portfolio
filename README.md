@@ -5,7 +5,9 @@ Source for [yuvaprakashsai.web.app](https://yuvaprakashsai.web.app/), a static s
 - `public/index.html`: all page content
 - `public/style.css`: styles, light and dark
 - `public/app.js`: the animations, the career trace, the skill search and the Ctrl K menu
+- `public/voice.js`, `public/voice-worklet.js`: the voice agent panel, loaded the first time someone opens it
 - `public/resume.pdf`: the resume linked from the page
+- `server/`: the voice agent's server (FastAPI and Socket.IO, relaying audio to the Gemini Live API)
 
 ## Preview locally
 
@@ -27,3 +29,21 @@ This deploys two Firebase Hosting sites in the `yuvaprakashsai-portfolio` projec
 
 - `main` → https://yuvaprakashsai.web.app, the portfolio itself
 - `legacy` → https://yuvaprakashsai-portfolio.web.app, the old address, which permanently redirects every path to the same path on the new address
+
+## Voice agent
+
+"Talk to me" opens a voice call with an AI version of me. The browser streams 16 kHz mic audio over Socket.IO to `server/`, which relays it to the Gemini Live API and streams the 24 kHz spoken reply back as it's generated, with live captions. The model answers only from `server/data/profile.json`, which goes into its instruction at the start of each call. Keep that file in step with the resume.
+
+Guardrails in the server: only the allowed websites can connect, at most 4 calls at once, 5 minutes per call and 12 calls per visitor per hour (all set in `.env`). Audio and transcripts are relayed, never stored or logged.
+
+Run it locally (from `server/`):
+
+```
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env    # then add your GEMINI_API_KEY
+uvicorn app.main:app --port 8000
+```
+
+On localhost the site uses http://127.0.0.1:8000 automatically (127.0.0.1 rather than localhost, so the browser doesn't attach your localhost cookies, which can get the connection refused with a 431 error). In production, the buttons stay hidden until the server's address is set in the `voice-server` meta tag in `public/index.html`. `server/Dockerfile` runs it on any host that supports WebSockets.

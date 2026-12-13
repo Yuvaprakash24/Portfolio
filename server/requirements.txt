@@ -1,0 +1,5 @@
+fastapi==0.168.0
+uvicorn==0.56.0
+python-socketio==5.19.1
+websockets==17.4
+python-dotenv==1.2.1

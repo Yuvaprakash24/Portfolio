@@ -396,6 +396,25 @@
     countIO.observe(el);
   });
 
+  /* ---------- voice agent: its code loads the first time someone opens it ---------- */
+  const voiceMeta = $('meta[name="voice-server"]');
+  const VOICE_URL = (((voiceMeta && voiceMeta.content) || '').trim()
+    // 127.0.0.1, not localhost: browsers send every localhost cookie (from any port) when opening the
+    // live connection, and a large cookie header gets it refused with "431 Request Header Fields Too Large".
+    || (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'http://127.0.0.1:8000' : '')).replace(/\/+$/, '');
+  const voiceOn = !!VOICE_URL && 'AudioWorkletNode' in window && !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
+  const loadScript = src => new Promise((ok, no) => {
+    const s = document.createElement('script');
+    s.src = src; s.onload = ok; s.onerror = no;
+    document.head.append(s);
+  });
+  let voiceLoad = null;
+  function openVoice() {
+    voiceLoad = voiceLoad || Promise.all([loadScript('vendor/socket.io.min.js'), loadScript('voice.js')]);
+    voiceLoad.then(() => window.__voice.open(VOICE_URL)).catch(() => { voiceLoad = null; toast('Couldn’t load the voice agent'); });
+  }
+  if (voiceOn) $$('[data-voice-open]').forEach(b => { b.hidden = false; b.addEventListener('click', openVoice); });
+
   /* ---------- command palette ---------- */
   const dlg = $('#palette'), input = $('#palInput'), list = $('#palList');
   const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
@@ -416,6 +435,7 @@
     { t: 'Switch theme', h: 'light / dark', run: toggleTheme },
     { t: 'Replay the intro', h: 'agent.run()', run: () => { go('top')(); runIntro(600); } }
   ];
+  if (voiceOn) cmds.unshift({ t: 'Talk to my portfolio', h: 'voice agent', run: openVoice });
   let shown = cmds, sel = 0;
   const fuzzy = (s, q) => { let i = 0; for (const ch of q) { i = s.indexOf(ch, i); if (i < 0) return false; i++; } return true; };
   function mark() {
@@ -467,6 +487,7 @@
   });
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   addEventListener('keydown', e => {
+    if (document.querySelector('dialog[open]:not(#palette)')) return;
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();
       dlg.open ? dlg.close() : openPalette();
