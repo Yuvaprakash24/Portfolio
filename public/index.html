@@ -329,7 +329,7 @@
           </div>
         </article>
 
-        <article class="proj reveal" id="proj-voice" data-path="projects/ai-portfolio-voice-agent" data-tags="nextjs fastapi socketio gemini voice-agents python vercel">
+        <article class="proj reveal" id="proj-voice" data-path="projects/ai-portfolio-voice-agent" data-tags="javascript fastapi socketio gemini voice-agents python docker render">
           <figure class="viz">
             <svg class="vz" viewBox="0 0 340 200" data-still="0.7" role="img" aria-label="Animated pipeline: microphone audio streams from the browser through a FastAPI and Socket.IO server to Gemini Live, which answers from a structured profile of my work given to it at the start of the session, and its spoken reply streams back.">
               <text class="t-ai" x="170" y="16" text-anchor="middle">mic_audio · 16 kHz →</text>
@@ -370,10 +370,10 @@
             <p>Ask about my work out loud and it answers as me. Your mic audio streams through a FastAPI and Socket.IO server to Gemini Live, which replies in speech from a structured profile of my work.</p>
             <ul>
               <li>Answers recruiters’ questions about my work, grounded on a structured profile given to the model at the start of each session.</li>
-              <li>Streams 16 kHz mic audio in and 24 kHz replies out live over Socket.IO, with polite fallbacks for questions it can’t answer.</li>
+              <li>Streams 16 kHz mic audio in and 24 kHz replies out over Socket.IO as they’re generated, with live captions, interruptions and polite fallbacks for questions it can’t answer.</li>
             </ul>
-            <p class="stack"><span>Next.js</span><span>FastAPI</span><span>Socket.IO</span><span>Gemini Live API</span></p>
-            <p class="links"><button class="link-btn" type="button" data-voice-open hidden>Talk to it live</button><a href="https://github.com/Yuvaprakash24/ai-voice-agent-frontend" target="_blank" rel="noopener">Frontend code <span aria-hidden="true">↗</span></a><a href="https://github.com/Yuvaprakash24/ai-voice-agent-backend" target="_blank" rel="noopener">Backend code <span aria-hidden="true">↗</span></a></p>
+            <p class="stack"><span>FastAPI</span><span>Socket.IO</span><span>Gemini Live API</span><span>JavaScript</span><span>Web Audio</span></p>
+            <p class="links"><button class="link-btn" type="button" data-voice-open hidden>Talk to it live</button><a href="https://github.com/Yuvaprakash24/Portfolio/blob/main/public/voice.js" target="_blank" rel="noopener">Frontend code <span aria-hidden="true">↗</span></a><a href="https://github.com/Yuvaprakash24/Portfolio/tree/main/server" target="_blank" rel="noopener">Backend code <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>
 
