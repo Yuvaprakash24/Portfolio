@@ -398,10 +398,12 @@
 
   /* ---------- voice agent: its code loads the first time someone opens it ---------- */
   const voiceMeta = $('meta[name="voice-server"]');
-  const VOICE_URL = (((voiceMeta && voiceMeta.content) || '').trim()
-    // 127.0.0.1, not localhost: browsers send every localhost cookie (from any port) when opening the
-    // live connection, and a large cookie header gets it refused with "431 Request Header Fields Too Large".
-    || (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'http://127.0.0.1:8000' : '')).replace(/\/+$/, '');
+  // Local previews use the local server (the hosted one only accepts the live site). 127.0.0.1, not localhost:
+  // browsers send every localhost cookie (from any port) when opening the live connection, and a large
+  // cookie header gets it refused with "431 Request Header Fields Too Large".
+  const VOICE_URL = (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)
+    ? 'http://127.0.0.1:8000'
+    : ((voiceMeta && voiceMeta.content) || '').trim()).replace(/\/+$/, '');
   const voiceOn = !!VOICE_URL && 'AudioWorkletNode' in window && !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
   const loadScript = src => new Promise((ok, no) => {
     const s = document.createElement('script');
