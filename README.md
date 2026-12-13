@@ -47,3 +47,10 @@ uvicorn app.main:app --port 8000
 ```
 
 On localhost the site uses http://127.0.0.1:8000 automatically (127.0.0.1 rather than localhost, so the browser doesn't attach your localhost cookies, which can get the connection refused with a 431 error). In production, the buttons stay hidden until the server's address is set in the `voice-server` meta tag in `public/index.html`. `server/Dockerfile` runs it on any host that supports WebSockets.
+
+### Hosting
+
+`render.yaml` deploys `server/` to Render's free plan (Singapore) as the `portfolio-voice` service. Create it in Render with New > Blueprint, pick this repo, and paste the Gemini key when Render asks for `GEMINI_API_KEY`. Pushes that change `server/` redeploy it automatically.
+
+Free Render services sleep after 15 minutes without traffic and take about a minute to wake, so an uptime monitor (UptimeRobot or cron-job.org) requests `/health` every 5 minutes to keep it awake. That one service uses about 744 of the 750 free hours a month, so don't keep another free service awake in the same Render workspace.
+

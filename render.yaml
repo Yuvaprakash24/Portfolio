@@ -1,0 +1,26 @@
+# Render Blueprint for the voice agent server (server/). Free plan, Singapore region.
+# The Gemini key is entered in the Render dashboard when the Blueprint is created; it is never committed.
+services:
+  - type: web
+    runtime: docker
+    name: portfolio-voice
+    plan: free
+    region: singapore
+    rootDir: server
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: models/gemini-4-live
+      - key: ALLOWED_ORIGINS
+        value: https://yuvaprakashsai.web.app,https://yuvaprakashsai.firebaseapp.com
+      - key: MAX_SESSIONS
+        value: "4"
+      - key: MAX_SESSION_SECONDS
+        value: "300"
+      - key: SESSIONS_PER_IP_PER_HOUR
+        value: "12"

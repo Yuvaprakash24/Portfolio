@@ -111,12 +111,12 @@ def _setup_message() -> dict:
     }
 
 
-@api.get("/")
+@api.api_route("/", methods=["GET", "HEAD"])
 async def root():
     return {"service": "portfolio-voice-agent"}
 
 
-@api.get("/health")
+@api.api_route("/health", methods=["GET", "HEAD"])  # uptime monitors often send HEAD
 async def health():
     return {
         "ok": bool(API_KEY),
