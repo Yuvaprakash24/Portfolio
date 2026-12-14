@@ -47,8 +47,24 @@
       ]
     },
     {
+      "company": "Sancara Shampad",
+      "role": "Product Manager Intern",
+      "dates": "Jan 2025 – Feb 2025",
+      "location": "Hyderabad",
+      "highlights": []
+    },
+    {
+      "company": "Resolv360 Consulting Services",
+      "role": "Full Stack Engineer Intern",
+      "dates": "Aug 2024 – Sep 2024",
+      "location": "Remote",
+      "highlights": [
+        "Full-stack internship with Django, Django REST Framework, React.js and PostgreSQL, testing APIs in Postman."
+      ]
+    },
+    {
       "company": "Learning Beyond Your Horizon (CBSE)",
-      "role": "Web Developer Intern (Front End Lead)",
+      "role": "Web Developer Intern and Front End Lead",
       "dates": "Jan 2024 – Apr 2024",
       "location": "Remote",
       "highlights": [
@@ -71,60 +87,186 @@
       "name": "Support Concierge",
       "what": "Multi-agent support ticket triage.",
       "details": "A ticket passes a classifier and an extractor, then a router written in plain code decides to auto-resolve it, draft a reply for human review, or escalate. Refund, account deletion, legal and security tickets can never be auto-resolved; that rule lives in code, not in a prompt. Ticket text is treated as untrusted input, prompt-injection phrases force an escalation, and every agent step is saved to SQLite as an audit trail with a command-line review queue.",
-      "stack": ["LangGraph", "OpenRouter", "Python", "SQLite", "pytest"],
+      "stack": [
+        "LangGraph",
+        "OpenRouter",
+        "Python",
+        "SQLite",
+        "pytest"
+      ],
       "link": "github.com/Yuvaprakash24/support-concierge"
     },
     {
       "name": "AI Social Media Agent",
       "what": "Brand-voice social posts, researched and published.",
       "details": "Learns a brand's voice from its website and documents, researches a topic, plans post angles, and writes posts for each platform with matching AI-generated images. Publishes to X, Facebook, Instagram and LinkedIn over OAuth, saving every post as an editable draft first. Research can be switched off to save API calls.",
-      "stack": ["LangGraph", "Django REST Framework", "Next.js", "Supabase", "OpenRouter", "SerpAPI", "Gemini"],
+      "stack": [
+        "LangGraph",
+        "Django REST Framework",
+        "Next.js",
+        "Supabase",
+        "OpenRouter",
+        "SerpAPI",
+        "Gemini"
+      ],
       "link": "github.com/Yuvaprakash24/marketing_agent"
     },
     {
       "name": "AI Portfolio Voice Agent",
       "what": "This voice agent: talk to my portfolio.",
       "details": "Visitors ask about my work out loud and it answers as me. Their mic audio streams at 16 kHz through a FastAPI and Socket.IO server to the Gemini Live API, which replies in 24 kHz speech, grounded on a structured profile of my work that is given to the model at the start of each session. It streams replies as they are generated, stops talking when interrupted, shows live captions, and falls back politely on questions it can't answer.",
-      "stack": ["FastAPI", "Socket.IO", "Gemini Live API", "JavaScript", "Web Audio"],
+      "stack": [
+        "FastAPI",
+        "Socket.IO",
+        "Gemini Live API",
+        "JavaScript",
+        "Web Audio"
+      ],
       "link": "github.com/Yuvaprakash24/Portfolio"
     },
     {
       "name": "Ultron",
-      "what": "Desktop AI voice assistant for Windows.",
-      "details": "Controls Windows apps by voice through a custom MCP server built on Python and the Win32 API. Safety is enforced in code: allowlisted apps only, screenshots of the active window only, blocked system shortcuts, a corner failsafe and an audit log of every action. It has a wake word, spoken progress, a live work view, Hindi and Telugu speech, and an animated 3D avatar.",
-      "stack": ["Python", "MCP", "Win32 API", "JavaScript"],
+      "what": "My own AI assistant with full access to my Windows PC: I talk, it works.",
+      "details": "Claude decides what to do, and a custom MCP server built on Python and the Win32 API carries it out. Saying Ultron wakes it or cuts in while it talks, and it shrinks to a corner window so I can watch it work. It schedules meetings, reads and drafts emails, plays music and writes notes. Safety is enforced in code, not by asking the model nicely: allowlisted apps only, disk wipes and registry edits blocked, three kill switches (a voice phrase, a cancel button, or pushing the mouse into a corner) and a log of every request. Shutting down or restarting needs my approval and a 15-second countdown, after a check for unsaved work. A 3D robot body built with three.js and MediaPipe follows me through the camera and can wave, backflip and fly away. It also speaks Hindi and Telugu. The demo video is on my LinkedIn and on this site.",
+      "stack": [
+        "Python",
+        "MCP",
+        "Win32 API",
+        "Claude API",
+        "JavaScript",
+        "three.js",
+        "MediaPipe"
+      ],
       "link": "private repository"
     },
     {
       "name": "Job Research AI Agent",
       "what": "Open-source job research agent.",
       "details": "Searches live job listings by role and location through SerpAPI, then a LangGraph flow uses DeepSeek to add company insights and tips for the target role.",
-      "stack": ["LangGraph", "LangChain", "DeepSeek", "SerpAPI", "FastAPI", "Next.js", "Tailwind CSS"],
+      "stack": [
+        "LangGraph",
+        "LangChain",
+        "DeepSeek",
+        "SerpAPI",
+        "FastAPI",
+        "Next.js",
+        "Tailwind CSS"
+      ],
       "link": "a live app and code on GitHub, linked from the portfolio"
     }
   ],
+  "hackathons_and_community": [
+    "Echo, built with a team of friends at the AI Tinkerers Agents Everywhere Global Hackathon in September 2026: an agent that taps into a company's existing knowledge across Jira, Slack, email, runbooks, incident reports and internal docs, and investigates before it answers.",
+    "Claude Community x AI Tinkerers Build Day in Hyderabad, July 2026: a curated, builders-only event where registrations were reviewed. I came without a team, joined three people I'd never met, and we built, debugged and presented a project by the end of the day."
+  ],
+  "writing": [
+    "A LinkedIn post about Ultron, the AI assistant I built for my own PC (December 2026).",
+    "A LinkedIn post comparing traditional and agentic AI system design (July 2026).",
+    "A LinkedIn post launching the Job Research AI Agent (July 2025)."
+  ],
   "skills": {
-    "AI and LLM development": ["LangChain", "LangGraph", "OpenAI API", "OpenAI Agents SDK", "Codex SDK", "Claude API", "Google Gemini API", "Hugging Face (Qwen3-Omni)", "OpenRouter", "SerpAPI", "Model Context Protocol (MCP)", "RAG", "Multi-agent systems", "Voice agents"],
-    "Programming languages": ["Python", "Java", "JavaScript", "C", "HTML", "CSS"],
-    "Frameworks and frontend": ["Django", "Django REST Framework", "FastAPI", "Socket.IO", "React.js", "Next.js", "Tailwind CSS", "Material UI", "Bootstrap"],
-    "Databases and backend": ["PostgreSQL", "MySQL", "SQLite", "MongoDB", "Firebase", "Supabase", "Azure AI Search"],
-    "Cloud, DevOps and CI/CD": ["Docker", "GitHub Actions", "AWS EC2", "DigitalOcean", "Render", "Vercel", "Netlify", "Cloudinary"],
-    "Observability": ["Langfuse", "Grafana"],
-    "Developer tools": ["Git", "GitHub", "VS Code", "Cursor", "Postman"]
+    "AI and LLM development": [
+      "LangChain",
+      "LangGraph",
+      "OpenAI API",
+      "OpenAI Agents SDK",
+      "Codex SDK",
+      "Claude API",
+      "Google Gemini API",
+      "Hugging Face (Qwen3-Omni)",
+      "OpenRouter",
+      "SerpAPI",
+      "Model Context Protocol (MCP)",
+      "RAG",
+      "Multi-agent systems",
+      "Voice agents"
+    ],
+    "Programming languages": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "C",
+      "HTML",
+      "CSS"
+    ],
+    "Frameworks and frontend": [
+      "Django",
+      "Django REST Framework",
+      "FastAPI",
+      "Socket.IO",
+      "React.js",
+      "Next.js",
+      "Tailwind CSS",
+      "Material UI",
+      "Bootstrap"
+    ],
+    "Databases and backend": [
+      "PostgreSQL",
+      "MySQL",
+      "SQLite",
+      "MongoDB",
+      "Firebase",
+      "Supabase",
+      "Azure AI Search"
+    ],
+    "Cloud, DevOps and CI/CD": [
+      "Docker",
+      "GitHub Actions",
+      "AWS EC2",
+      "DigitalOcean",
+      "Render",
+      "Vercel",
+      "Netlify",
+      "Cloudinary"
+    ],
+    "Observability": [
+      "Langfuse",
+      "Grafana"
+    ],
+    "Developer tools": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Cursor",
+      "Postman"
+    ]
   },
   "achievements": [
     "Rank 16 out of 26,309 in CodeChef Starters 158, and a top-100 finish five times.",
     "Solved 950+ data structures and algorithms problems across LeetCode, CodeChef and Codeforces."
   ],
   "certifications": [
-    "Building with the Claude API, from Anthropic Academy.",
+    "Building with the Claude API, from Anthropic Academy (March 2026).",
     "Introduction to Model Context Protocol (MCP), from Anthropic Academy.",
+    "Career Essentials in Generative AI, from Microsoft and LinkedIn (November 2023).",
     "Elite + Silver certification in The Joy of Computing Using Python, from IIT Madras (NPTEL).",
-    "Career Essentials in Cybersecurity, from Microsoft and LinkedIn."
+    "Google Cybersecurity, on Coursera (April 2024).",
+    "Career Essentials in Cybersecurity, from Microsoft and LinkedIn (April 2024).",
+    "Introduction to Cybersecurity, from Cisco (April 2024).",
+    "CCNA: Introduction to Networks, from Cisco (March 2024).",
+    "Cisco Certified Network Associate (CCNA), from Cisco Networking Academy (February 2023).",
+    "Cyber Security, from ISRO (December 2023).",
+    "Python, from HCL GUVI (August 2023).",
+    "Problem Solving Through Programming in C, from IIT Kharagpur (NPTEL)."
   ],
   "education": [
-    {"school": "ACE Engineering College, JNTU Hyderabad", "degree": "B.Tech in Information Technology (CSIT)", "years": "2021 – 2025", "score": "8/10 CGPA"},
-    {"school": "Sri Chaitanya Junior College", "degree": "Intermediate, MPC", "years": "2019 – 2021", "score": "8.8/10 CGPA"},
-    {"school": "Sri Chaitanya E-Techno School", "degree": "Secondary School Education", "years": "2019", "score": "10/10 CGPA"}
+    {
+      "school": "ACE Engineering College, JNTU Hyderabad",
+      "degree": "B.Tech in Information Technology (CSIT)",
+      "years": "2021 – 2025",
+      "score": "8/10 CGPA"
+    },
+    {
+      "school": "Sri Chaitanya Junior College",
+      "degree": "Intermediate, MPC",
+      "years": "2019 – 2021",
+      "score": "8.8/10 CGPA"
+    },
+    {
+      "school": "Sri Chaitanya E-Techno School",
+      "degree": "Secondary School Education",
+      "years": "2019",
+      "score": "10/10 CGPA"
+    }
   ]
 }

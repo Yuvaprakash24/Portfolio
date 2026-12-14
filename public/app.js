@@ -396,6 +396,31 @@
     countIO.observe(el);
   });
 
+  /* ---------- media viewer (project photos and demo video) ---------- */
+  const lb = $('#lightbox');
+  if (lb && typeof lb.showModal === 'function') {
+    const stage = $('.lb-stage', lb), cap = $('.lb-cap', lb), title = $('.lb-title', lb);
+    $$('[data-media]').forEach(tile => tile.addEventListener('click', () => {
+      const isVideo = tile.dataset.media === 'video';
+      const el = document.createElement(isVideo ? 'video' : 'img');
+      if (isVideo) {
+        Object.assign(el, { controls: true, playsInline: true, preload: 'metadata', poster: tile.dataset.poster || '' });
+      } else {
+        el.alt = ($('img', tile) || {}).alt || tile.dataset.caption || '';
+        el.decoding = 'async';
+      }
+      el.src = tile.dataset.src;
+      stage.replaceChildren(el);
+      cap.textContent = tile.dataset.caption || '';
+      title.textContent = tile.dataset.title || 'media';
+      lb.showModal();
+      if (isVideo) el.play().catch(() => {});   // autoplay can be refused; the controls stay
+    }));
+    lb.addEventListener('close', () => { if (!lb.open) stage.replaceChildren(); });   // stops the video and frees it
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+    $('[data-lb-close]', lb).addEventListener('click', () => lb.close());
+  }
+
   /* ---------- voice agent: its code loads the first time someone opens it ---------- */
   const voiceMeta = $('meta[name="voice-server"]');
   // Local previews use the local server (the hosted one only accepts the live site). 127.0.0.1, not localhost:
@@ -426,6 +451,7 @@
   const cmds = [
     { t: 'Go to Experience', h: '#experience', run: go('experience') },
     { t: 'Go to Projects', h: '#projects', run: go('projects') },
+    { t: 'Go to Hackathons & community', h: '#community', run: go('community') },
     { t: 'Go to Skills', h: '#skills', run: go('skills') },
     { t: 'Go to Achievements', h: '#achievements', run: go('achievements') },
     { t: 'Go to Contact', h: '#contact', run: go('contact') },

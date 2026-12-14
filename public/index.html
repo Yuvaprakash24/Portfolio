@@ -48,6 +48,7 @@
     <nav class="links" aria-label="Sections">
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#community">Community</a>
       <a href="#skills">Skills</a>
       <a href="#achievements">Achievements</a>
       <a href="#contact">Contact</a>
@@ -68,7 +69,7 @@
     <canvas id="graph" aria-hidden="true"></canvas>
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="whoami mono"><span class="user">yuva@hyderabad</span><span class="path">~</span><span class="dollar">$</span><span class="typed">whoami</span></p>
+        <div class="who"><img class="avatar" src="media/profile.webp" alt="Yuva Prakash Sai Gunupuru" width="480" height="480" decoding="async"><p class="whoami mono"><span class="user">yuva@hyderabad</span><span class="path">~</span><span class="dollar">$</span><span class="typed">whoami</span></p></div>
         <h1 class="name" id="name">Yuva Prakash Sai Gunupuru</h1>
         <p class="role"><b>AI Engineer</b> in Hyderabad, India. I build LLM agents that run in production, and the guardrails and tracing that keep them honest.</p>
         <div class="ctas">
@@ -121,7 +122,7 @@
       <div class="trace reveal" id="trace">
         <div class="trace-top">
           <p class="trace-id mono"><span class="muted">trace</span> career <span class="live-pill"><i></i>live</span></p>
-          <p class="legend mono"><span class="lg ai">AI engineering</span><span class="lg web">Web development</span></p>
+          <p class="legend mono"><span class="lg ai">AI engineering</span><span class="lg web">Web development</span><span class="lg pm">Product</span></p>
           <button class="btn sm" id="expandAll" type="button">Expand all</button>
         </div>
         <div class="axis" aria-hidden="true"><span></span><span></span><span></span><div class="scale"></div></div>
@@ -176,6 +177,34 @@
                 <li><span class="tag">chatbot</span><span>Created a WhatsApp chatbot that handles bookings and status checks for <strong>500+ users</strong>.</span></li>
                 <li><span class="tag">web</span><span>Built a university client’s accessible e-commerce site for blind users, using Django REST and Next.js.</span></li>
               </ul>
+              <p class="proof"><button class="proof-btn" type="button" data-media="image" data-src="media/cert-reacredence.webp" data-title="internship_certificate.png" data-caption="My internship certificate from ReaCredence IT Solutions."><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4z M9.5 1.5V5H13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Internship certificate</button></p>
+            </div></div>
+          </li>
+
+          <li class="span pm" id="exp-sancara" data-from="2025-01" data-to="2025-02" data-path="experience/sancara-shampad">
+            <button class="span-row" type="button" aria-expanded="false" aria-controls="exp-sancara-body">
+              <span class="chev" aria-hidden="true"></span>
+              <span class="span-name"><b>Sancara Shampad</b><span>Product Manager Intern</span></span>
+              <span class="span-when mono">Jan → Feb 2025</span>
+              <span class="track" aria-hidden="true"><span class="bar"></span></span>
+            </button>
+            <div class="span-wrap" id="exp-sancara-body"><div class="span-inner">
+              <p class="span-meta mono">Hyderabad · Jan 2025 – Feb 2025</p>
+            </div></div>
+          </li>
+
+          <li class="span web" id="exp-resolv360" data-from="2024-08" data-to="2024-09" data-path="experience/resolv360" data-tags="django drf react postgresql postman">
+            <button class="span-row" type="button" aria-expanded="false" aria-controls="exp-resolv360-body">
+              <span class="chev" aria-hidden="true"></span>
+              <span class="span-name"><b>Resolv360 Consulting Services</b><span>Full Stack Engineer Intern</span></span>
+              <span class="span-when mono">Aug → Sep 2024</span>
+              <span class="track" aria-hidden="true"><span class="bar"></span></span>
+            </button>
+            <div class="span-wrap" id="exp-resolv360-body"><div class="span-inner">
+              <p class="span-meta mono">Remote · Aug 2024 – Sep 2024</p>
+              <ul class="events">
+                <li><span class="tag">web</span><span>Full-stack internship with Django, Django REST Framework, React.js and PostgreSQL, testing APIs in Postman.</span></li>
+              </ul>
             </div></div>
           </li>
 
@@ -192,6 +221,7 @@
                 <li><span class="tag">lead</span><span>Led an 8-member frontend team that delivered the platform’s UI/UX <strong>2 weeks ahead of schedule</strong>.</span></li>
                 <li><span class="tag">frontend</span><span>Built 10+ components, improving platform load performance by <strong>25%</strong>.</span></li>
               </ul>
+              <p class="proof"><button class="proof-btn" type="button" data-media="image" data-src="media/letter-lbyh.webp" data-title="letter_of_recommendation.pdf" data-caption="Letter of recommendation from Learning Beyond Your Horizon."><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4z M9.5 1.5V5H13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Letter of recommendation</button></p>
             </div></div>
           </li>
 
@@ -207,6 +237,7 @@
               <ul class="events">
                 <li><span class="tag">web</span><span>Customized the Django Admin to manage user data, permissions and workflows, improving admin efficiency by <strong>35%</strong>.</span></li>
               </ul>
+              <p class="proof"><button class="proof-btn" type="button" data-media="image" data-src="media/cert-ey.webp" data-title="completion_certificate.pdf" data-caption="My EY internship completion certificate, with AICTE and Edunet Foundation."><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4z M9.5 1.5V5H13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Completion certificate</button></p>
             </div></div>
           </li>
         </ol>
@@ -270,7 +301,12 @@
               <li>Ticket text is wrapped as untrusted input, and jailbreak phrases force an escalation.</li>
               <li>Every agent step is saved to SQLite as an audit trail, with a command-line review queue for humans.</li>
             </ul>
-            <p class="stack"><span>LangGraph</span><span>OpenRouter</span><span>Python</span><span>SQLite</span><span>pytest</span></p>
+                        <div class="media">
+              <button class="media-tile" type="button" data-media="image" data-src="media/concierge-architecture.webp" data-title="architecture_diagram.png" data-caption="How a ticket moves through the classifier, extractor, router and drafter agents before it is saved.">
+                <img src="media/concierge-architecture-thumb.webp" alt="Support Concierge architecture diagram" width="480" height="443" loading="lazy" decoding="async">
+              </button>
+            </div>
+<p class="stack"><span>LangGraph</span><span>OpenRouter</span><span>Python</span><span>SQLite</span><span>pytest</span></p>
             <p class="links"><a href="https://github.com/Yuvaprakash24/support-concierge" target="_blank" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>
@@ -324,6 +360,17 @@
               <li>Publishes to X, Facebook, Instagram and LinkedIn over OAuth, saving every post as an editable draft first.</li>
               <li>Research can be switched off to save API calls.</li>
             </ul>
+            <div class="media">
+              <button class="media-tile" type="button" data-media="image" data-src="media/social-posts.webp" data-title="marketing-agent · social media" data-caption="Drafts written for each platform, each with its own copy, hashtags, sources and AI-generated images, ready to edit or publish.">
+                <img src="media/social-posts-thumb.webp" alt="AI Social Media Agent showing generated LinkedIn, Twitter and Instagram drafts with images" width="640" height="400" loading="lazy" decoding="async">
+              </button>
+              <button class="media-tile" type="button" data-media="image" data-src="media/social-edit.webp" data-title="marketing-agent · edit post" data-caption="Editing an Instagram draft: the post text, its hashtags, and the image prompt used to regenerate the picture.">
+                <img src="media/social-edit-thumb.webp" alt="Editing an Instagram draft in the AI Social Media Agent" width="640" height="400" loading="lazy" decoding="async">
+              </button>
+              <button class="media-tile" type="button" data-media="image" data-src="media/social-dashboard.webp" data-title="marketing-agent · dashboard" data-caption="The dashboard for a test brand: post counts, recent drafts, and connected Facebook, Instagram, LinkedIn and X accounts.">
+                <img src="media/social-dashboard-thumb.webp" alt="AI Social Media Agent dashboard with connected Facebook, Instagram, LinkedIn and X accounts" width="640" height="400" loading="lazy" decoding="async">
+              </button>
+            </div>
             <p class="stack"><span>LangGraph</span><span>Django REST Framework</span><span>Next.js</span><span>Supabase</span><span>OpenRouter</span><span>SerpAPI</span><span>Gemini</span></p>
             <p class="links"><a href="https://github.com/Yuvaprakash24/marketing_agent" target="_blank" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a></p>
           </div>
@@ -372,12 +419,17 @@
               <li>Answers recruiters’ questions about my work, grounded on a structured profile given to the model at the start of each session.</li>
               <li>Streams 16 kHz mic audio in and 24 kHz replies out over Socket.IO as they’re generated, with live captions, interruptions and polite fallbacks for questions it can’t answer.</li>
             </ul>
-            <p class="stack"><span>FastAPI</span><span>Socket.IO</span><span>Gemini Live API</span><span>JavaScript</span><span>Web Audio</span></p>
+                        <div class="media">
+              <button class="media-tile" type="button" data-media="image" data-src="media/voice-call.webp" data-title="voice.call(&quot;yuva&quot;)" data-caption="A live call on this site: the agent greets the caller and listens, with captions as it speaks.">
+                <img src="media/voice-call-thumb.webp" alt="The voice agent panel during a live call, showing the greeting caption" width="480" height="471" loading="lazy" decoding="async">
+              </button>
+            </div>
+<p class="stack"><span>FastAPI</span><span>Socket.IO</span><span>Gemini Live API</span><span>JavaScript</span><span>Web Audio</span></p>
             <p class="links"><button class="link-btn" type="button" data-voice-open hidden>Talk to it live</button><a href="https://github.com/Yuvaprakash24/Portfolio" target="_blank" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>
 
-        <article class="proj reveal" id="proj-ultron" data-path="projects/ultron" data-tags="python mcp javascript voice-agents">
+        <article class="proj reveal" id="proj-ultron" data-path="projects/ultron" data-tags="python mcp javascript voice-agents claude-api">
           <figure class="viz">
             <svg class="vz" viewBox="0 0 340 190" data-still="1.1" role="img" aria-label="Animated pipeline: voice commands reach a custom MCP server and an allowlist gate. Requests for Chrome and Zoom pass, a system-key request is blocked, and each action is written to an audit log.">
               <path class="ed" d="M84 63H104M196 63H209"/>
@@ -411,13 +463,27 @@
           <div class="proj-body">
             <h3>Ultron</h3>
             <p class="kind mono">Desktop voice assistant</p>
-            <p>Controls Windows apps by voice through a custom MCP server built on Python and the Win32 API.</p>
+            <p>My own AI assistant with full access to my PC: I talk, it works. Claude decides what to do, and a custom MCP server built on Python and the Win32 API carries it out.</p>
             <ul>
-              <li>Safety is enforced in code: allowlisted apps only, screenshots of the active window only, blocked system shortcuts, a corner failsafe and an audit log of every action.</li>
-              <li>Wake word, spoken progress, a live work view, Hindi and Telugu speech, and an animated 3D avatar.</li>
+              <li>Hands-free: saying “Ultron” wakes it or cuts in while it talks, and it shrinks to a corner window so I can watch it work. It schedules meetings, reads and drafts emails, plays music and writes notes.</li>
+              <li>Safety is enforced in code, not by asking the model nicely: allowlisted apps only, disk wipes and registry edits blocked, three kill switches (a voice phrase, a cancel button, the mouse in a corner) and a log of every request. Shutdown needs my approval and a 15-second countdown, after a check for unsaved work.</li>
+              <li>A 3D robot body (three.js and MediaPipe) follows me through the camera and can wave, backflip and fly away. It also speaks Hindi and Telugu.</li>
             </ul>
-            <p class="stack"><span>Python</span><span>MCP</span><span>Win32 API</span><span>JavaScript</span></p>
-            <p class="links"><span class="private mono">private repository</span></p>
+            <div class="media">
+              <button class="media-tile is-video" type="button" data-media="video" data-src="media/ultron-demo.mp4" data-poster="media/ultron-demo-poster.webp" data-title="ultron.demo()" data-caption="Ultron wakes up, adds a meeting to my Google Calendar, then plays a song on YouTube.">
+                <img src="media/ultron-demo-thumb.webp" alt="" width="478" height="238" loading="lazy" decoding="async">
+                <span class="media-play"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>Demo · 1:00</span>
+              </button>
+              <button class="media-tile" type="button" data-media="image" data-src="media/ultron-idle.webp" data-title="ultron.idle" data-caption="Ultron's 3D body on my monitor, waiting for “Ultron”.">
+                <img src="media/ultron-idle-thumb.webp" alt="Ultron's 3D robot on my monitor, waiting for a command" width="480" height="295" loading="lazy" decoding="async">
+              </button>
+              <button class="media-tile" type="button" data-media="image" data-src="media/ultron-flyaway.webp" data-title="ultron.fly_away()" data-caption="One of its moves: flying away, rockets on.">
+                <img src="media/ultron-flyaway-thumb.webp" alt="Ultron's 3D robot flying away with rocket boots" width="480" height="285" loading="lazy" decoding="async">
+              </button>
+            </div>
+            <p class="credit mono">3D robot model by Chernov Egor, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a></p>
+            <p class="stack"><span>Python</span><span>MCP</span><span>Win32 API</span><span>Claude API</span><span>JavaScript</span><span>three.js</span><span>MediaPipe</span></p>
+            <p class="links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535013063318659073/" target="_blank" rel="noopener">Demo post on LinkedIn <span aria-hidden="true">↗</span></a><span class="private mono">private repository</span></p>
           </div>
         </article>
 
@@ -456,7 +522,15 @@
             <h3>Job Research AI Agent</h3>
             <p class="kind mono">Open-source job research agent</p>
             <p>Searches live job listings by role and location through SerpAPI, then a LangGraph flow uses DeepSeek to add insights and tips for your target role.</p>
-            <p class="stack"><span>LangGraph</span><span>LangChain</span><span>DeepSeek</span><span>SerpAPI</span><span>FastAPI</span><span>Next.js</span><span>Tailwind CSS</span></p>
+                        <div class="media">
+              <button class="media-tile" type="button" data-media="image" data-src="media/job-results.webp" data-title="jobs.search(&quot;AI Engineer&quot;, &quot;Hyderabad&quot;)" data-caption="Live results for “AI Engineer” in Hyderabad, with requirements and benefits pulled from each listing.">
+                <img src="media/job-results-thumb.webp" alt="Job Research AI results listing AI Engineer roles in Hyderabad" width="480" height="300" loading="lazy" decoding="async">
+              </button>
+              <button class="media-tile" type="button" data-media="image" data-src="media/job-home.webp" data-title="job-researcher.vercel.app" data-caption="The search form: a job title and a location are all it needs.">
+                <img src="media/job-home-thumb.webp" alt="Job Research AI search form" width="480" height="300" loading="lazy" decoding="async">
+              </button>
+            </div>
+<p class="stack"><span>LangGraph</span><span>LangChain</span><span>DeepSeek</span><span>SerpAPI</span><span>FastAPI</span><span>Next.js</span><span>Tailwind CSS</span></p>
             <p class="links"><a href="https://job-researcher.vercel.app" target="_blank" rel="noopener">Live app <span aria-hidden="true">↗</span></a><a href="https://github.com/Yuvaprakash24/JobResearcher-AI_Agent" target="_blank" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a></p>
           </div>
         </article>
@@ -465,6 +539,61 @@
   </section>
 
   <!-- Skills: pick one and grep my work for it -->
+  <section class="sec" id="community">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <h2>Hackathons &amp; community</h2>
+        <p class="sec-sub">Building with other people, and writing about what I learn.</p>
+      </header>
+      <div class="comm-grid">
+        <article class="comm reveal" id="comm-echo">
+          <p class="comm-when mono"><time datetime="2026-09">Sep 2026</time><span>team project</span></p>
+          <h3>Echo</h3>
+          <p class="kind mono">AI Tinkerers · Agents Everywhere Global Hackathon</p>
+          <p>With a team of friends, I built Echo: an agent that taps into a company's existing knowledge across Jira, Slack, email, runbooks, incident reports and internal docs, and investigates before it answers instead of giving a generic reply.</p>
+                      <div class="media">
+              <button class="media-tile" type="button" data-media="image" data-src="media/echo-overview.webp" data-title="echo.overview" data-caption="Echo searches an organisation’s collective memory and answers with evidence instead of guesses.">
+                <img src="media/echo-overview-thumb.webp" alt="Echo product overview graphic" width="480" height="320" loading="lazy" decoding="async">
+              </button>
+              <button class="media-tile" type="button" data-media="image" data-src="media/echo-hackathon.webp" data-title="hackathon_mode.on" data-caption="Hackathon mode: on.">
+                <img src="media/echo-hackathon-thumb.webp" alt="A laptop and notes on a desk at the hackathon" width="480" height="360" loading="lazy" decoding="async">
+              </button>
+              <button class="media-tile" type="button" data-media="image" data-src="media/echo-team.webp" data-title="team.echo" data-caption="The team behind Echo.">
+                <img src="media/echo-team-thumb.webp" alt="Yuva with his four teammates at the hackathon" width="480" height="360" loading="lazy" decoding="async">
+              </button>
+            </div>
+<p class="links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7505505926393712641/" target="_blank" rel="noopener">Hackathon post on LinkedIn <span aria-hidden="true">↗</span></a></p>
+        </article>
+        <article class="comm reveal" id="comm-buildday">
+          <p class="comm-when mono"><time datetime="2026-07-05">Jul 2026</time><span>Hyderabad</span></p>
+          <h3>Claude Community × AI Tinkerers Build Day</h3>
+          <p class="kind mono">Builders-only, selected participants</p>
+          <p>A curated build day where every registration was reviewed. I came without a team, joined three people I'd never met, and by the end of the day we had built, debugged and presented our project.</p>
+                      <div class="media">
+              <button class="media-tile" type="button" data-media="image" data-src="media/buildday-presenting.webp" data-title="build_day.demos" data-caption="Teams presenting what they built by the end of the day.">
+                <img src="media/buildday-presenting-thumb.webp" alt="A builder presenting a project on a screen at the Build Day" width="480" height="279" loading="lazy" decoding="async">
+              </button>
+              <button class="media-tile" type="button" data-media="image" data-src="media/buildday-team.webp" data-title="build_day.people" data-caption="Builders I met on the day.">
+                <img src="media/buildday-team-thumb.webp" alt="Yuva with other builders at the Build Day" width="480" height="360" loading="lazy" decoding="async">
+              </button>
+              <button class="media-tile" type="button" data-media="image" data-src="media/buildday-venue.webp" data-title="build_day.venue" data-caption="The venue, full of builders.">
+                <img src="media/buildday-venue-thumb.webp" alt="A large room of people building at laptops" width="480" height="360" loading="lazy" decoding="async">
+              </button>
+            </div>
+<p class="links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7479749069037322241/" target="_blank" rel="noopener">Build Day post on LinkedIn <span aria-hidden="true">↗</span></a></p>
+        </article>
+      </div>
+      <div class="writing reveal">
+        <h3>Writing on LinkedIn</h3>
+        <ul>
+          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535013063318659073/" target="_blank" rel="noopener">I built my own AI assistant, Ultron <span aria-hidden="true">↗</span></a><span class="mono muted">Dec 2026</span></li>
+          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7486671168209502208/" target="_blank" rel="noopener">Traditional vs agentic AI system design <span aria-hidden="true">↗</span></a><span class="mono muted">Jul 2026</span></li>
+          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7347669770172801024/" target="_blank" rel="noopener">Launching the Job Research AI Agent <span aria-hidden="true">↗</span></a><span class="mono muted">Jul 2025</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="skills">
     <div class="wrap">
       <header class="sec-head reveal">
@@ -537,11 +666,24 @@
         <div class="certs reveal">
           <h3>Certifications</h3>
           <ul>
-            <li id="cert-claude" data-path="certifications/building-with-the-claude-api" data-tags="claude-api"><span>Building with the Claude API</span><span class="mono muted">Anthropic Academy</span></li>
+            <li id="cert-claude" data-path="certifications/building-with-the-claude-api" data-tags="claude-api"><span>Building with the Claude API</span><span class="mono muted">Anthropic Academy · <a class="verify" href="https://verify.skilljar.com/c/4or8soqxzpj4" target="_blank" rel="noopener">verify <span aria-hidden="true">↗</span></a></span></li>
             <li id="cert-mcp" data-path="certifications/introduction-to-mcp" data-tags="mcp"><span>Introduction to Model Context Protocol</span><span class="mono muted">Anthropic Academy</span></li>
+            <li id="cert-genai" data-path="certifications/career-essentials-in-generative-ai"><span>Career Essentials in Generative AI</span><span class="mono muted">Microsoft and LinkedIn · <a class="verify" href="https://www.linkedin.com/learning/certificates/aeb72de04f0b90e396eadcda1cfcced0a37d9fc3d16bc09974ec64bd71992dc7" target="_blank" rel="noopener">verify <span aria-hidden="true">↗</span></a></span></li>
             <li id="cert-nptel" data-path="certifications/joy-of-computing-python" data-tags="python"><span>The Joy of Computing Using Python, Elite + Silver</span><span class="mono muted">IIT Madras (NPTEL)</span></li>
-            <li><span>Career Essentials in Cybersecurity</span><span class="mono muted">Microsoft and LinkedIn</span></li>
+            <li><span>Google Cybersecurity</span><span class="mono muted">Google, on Coursera · <a class="verify" href="https://coursera.org/share/64c3a35ca9b121aba1c6a10d01d16d5f" target="_blank" rel="noopener">verify <span aria-hidden="true">↗</span></a></span></li>
           </ul>
+          <details class="more-certs">
+            <summary class="mono">7 more certifications</summary>
+            <ul>
+              <li><span>Career Essentials in Cybersecurity</span><span class="mono muted">Microsoft and LinkedIn · <a class="verify" href="https://www.linkedin.com/learning/certificates/79d0e755a43d77fb6df644813bd04285dffba0950a904bd514a131a1dd39d2a9" target="_blank" rel="noopener">verify <span aria-hidden="true">↗</span></a></span></li>
+              <li><span>Introduction to Cybersecurity</span><span class="mono muted">Cisco · <a class="verify" href="https://www.credly.com/badges/b95d116d-750c-4735-a8c2-3ff5d9d1d4f7" target="_blank" rel="noopener">verify <span aria-hidden="true">↗</span></a></span></li>
+              <li><span>CCNA: Introduction to Networks</span><span class="mono muted">Cisco · <a class="verify" href="https://www.credly.com/badges/8ff33e84-03d1-4678-b3d2-0197c1073bc6" target="_blank" rel="noopener">verify <span aria-hidden="true">↗</span></a></span></li>
+              <li><span>Cisco Certified Network Associate (CCNA)</span><span class="mono muted">Cisco Networking Academy · <a class="verify" href="https://drive.google.com/file/d/1OvFvQPbzXM_36OHoAHW2XXOUjP2Nlrbc/view" target="_blank" rel="noopener">verify <span aria-hidden="true">↗</span></a></span></li>
+              <li><span>Cyber Security</span><span class="mono muted">ISRO · <a class="verify" href="https://drive.google.com/file/d/1-I2sQUlRP6StIh0u5y9g9vDSB0TEAJvn/view" target="_blank" rel="noopener">verify <span aria-hidden="true">↗</span></a></span></li>
+              <li><span>Python</span><span class="mono muted">HCL GUVI</span></li>
+              <li><span>Problem Solving Through Programming in C</span><span class="mono muted">IIT Kharagpur (NPTEL)</span></li>
+            </ul>
+          </details>
         </div>
         <div class="edu reveal">
           <h3>Education</h3>
@@ -596,6 +738,18 @@
     <p class="pal-foot mono"><span>↑ ↓ to move</span><span>Enter to run</span><span>Esc to close</span></p>
   </div>
 </dialog>
+<dialog class="lightbox" id="lightbox" aria-labelledby="lbTitle">
+  <div class="term-bar">
+    <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="term-title lb-title" id="lbTitle">media</span>
+    <button class="icon-btn small" type="button" data-lb-close aria-label="Close the viewer" title="Close">
+      <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="lb-stage"></div>
+  <p class="lb-cap"></p>
+</dialog>
+
 <dialog class="voice" id="voice" aria-labelledby="vTitle">
   <div class="voice-in">
     <div class="term-bar">
